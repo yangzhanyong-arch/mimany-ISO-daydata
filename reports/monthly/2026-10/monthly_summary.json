@@ -1,0 +1,754 @@
+{
+ "month": "2026-10",
+ "prev_month": "2026-09",
+ "cur_span": [
+  "2026-10-01",
+  "2026-10-31"
+ ],
+ "prev_span": [
+  "2026-09-01",
+  "2026-09-30"
+ ],
+ "generated_at_bj": "2026-11-29 18:45",
+ "chart_font": "WenQuanYi Micro Hei",
+ "weather": {
+  "CAISO": {
+   "city": "Los Angeles",
+   "cur": {
+    "days": 31,
+    "avg_f": 73.4,
+    "hdd": 9.0,
+    "cdd": 268.0
+   },
+   "prev": {
+    "days": 30,
+    "avg_f": 75.5,
+    "hdd": 0.0,
+    "cdd": 316.0
+   },
+   "yoy": {
+    "days": 31,
+    "avg_f": 66.8,
+    "hdd": 27.0,
+    "cdd": 81.0
+   }
+  },
+  "ERCOT": {
+   "city": "Houston",
+   "cur": {
+    "days": 31,
+    "avg_f": 75.2,
+    "hdd": 4.0,
+    "cdd": 320.0
+   },
+   "prev": {
+    "days": 30,
+    "avg_f": 83.2,
+    "hdd": 0.0,
+    "cdd": 545.0
+   },
+   "yoy": {
+    "days": 31,
+    "avg_f": 75.8,
+    "hdd": 20.0,
+    "cdd": 354.0
+   }
+  },
+  "PJM": {
+   "city": "Philadelphia",
+   "cur": {
+    "days": 31,
+    "avg_f": 58.9,
+    "hdd": 213.0,
+    "cdd": 23.0
+   },
+   "prev": {
+    "days": 30,
+    "avg_f": 70.0,
+    "hdd": 28.0,
+    "cdd": 178.0
+   },
+   "yoy": {
+    "days": 31,
+    "avg_f": 58.6,
+    "hdd": 214.0,
+    "cdd": 16.0
+   }
+  }
+ },
+ "nuclear_fleet": null,
+ "eia_gas_storage": null,
+ "isos": {
+  "CAISO": {
+   "label": "CAISO",
+   "name_cn": "加州独立系统运营商",
+   "main_hub": "SP15",
+   "rt": {
+    "atc": 45.82,
+    "b5x16": null,
+    "b2x16": 43.34,
+    "b7x8": 50.79,
+    "p99": 58.09,
+    "p95": 56.7,
+    "p50": 45.12,
+    "p5": 34.58,
+    "max": 58.33,
+    "min": 34.35,
+    "std": 6.8,
+    "neg_hours": 0,
+    "neg_pct": 0.0,
+    "spike_100_hours": 0,
+    "days": 1,
+    "hours": 24
+   },
+   "rt_prev": null,
+   "da": {
+    "atc": 47.25,
+    "b5x16": null,
+    "b2x16": 46.74,
+    "b7x8": 48.28,
+    "p99": 53.96,
+    "p95": 53.87,
+    "p50": 48.06,
+    "p5": 40.58,
+    "max": 53.97,
+    "min": 40.16,
+    "std": 4.83,
+    "neg_hours": 0,
+    "neg_pct": 0.0,
+    "spike_100_hours": 0,
+    "days": 1,
+    "hours": 24
+   },
+   "rt_mom_pct": null,
+   "dart_avg": 1.43,
+   "bess": {
+    "tb2_month": 0.03,
+    "tb2_30d": 0.88,
+    "tb4_month": 0.05,
+    "tb4_30d": 1.48,
+    "days": 1
+   },
+   "capture": {
+    "wind": null,
+    "solar": null
+   },
+   "basis": {
+    "pair": "SP15 - NP15",
+    "cur_avg": 2.52,
+    "prev_avg": null,
+    "cur_std": 6.79
+   },
+   "fuel_mix": {
+    "share_pct": {}
+   },
+   "load": {
+    "avg_mw": 21166.0,
+    "peak_mw": 23735.0,
+    "mom_pct": null
+   },
+   "ihr": null
+  },
+  "ERCOT": {
+   "label": "ERCOT",
+   "name_cn": "德州电力可靠性委员会",
+   "main_hub": "North",
+   "rt": {
+    "atc": 49.84,
+    "b5x16": null,
+    "b2x16": 53.73,
+    "b7x8": 42.05,
+    "p99": 111.45,
+    "p95": 105.29,
+    "p50": 39.34,
+    "p5": 34.64,
+    "max": 112.17,
+    "min": 33.51,
+    "std": 22.57,
+    "neg_hours": 0,
+    "neg_pct": 0.0,
+    "spike_100_hours": 2,
+    "days": 1,
+    "hours": 24
+   },
+   "rt_prev": null,
+   "da": {
+    "atc": 41.48,
+    "b5x16": null,
+    "b2x16": 43.17,
+    "b7x8": 38.11,
+    "p99": 54.63,
+    "p95": 54.25,
+    "p50": 39.18,
+    "p5": 34.24,
+    "max": 54.64,
+    "min": 34.07,
+    "std": 6.59,
+    "neg_hours": 0,
+    "neg_pct": 0.0,
+    "spike_100_hours": 0,
+    "days": 1,
+    "hours": 24
+   },
+   "rt_mom_pct": null,
+   "dart_avg": -8.35,
+   "bess": {
+    "tb2_month": 0.12,
+    "tb2_30d": 3.6,
+    "tb4_month": 0.18,
+    "tb4_30d": 5.35,
+    "days": 1
+   },
+   "capture": {
+    "wind": null,
+    "solar": null
+   },
+   "basis": {
+    "pair": "Houston - West",
+    "cur_avg": -31.16,
+    "prev_avg": null,
+    "cur_std": 12.8
+   },
+   "fuel_mix": {
+    "share_pct": {}
+   },
+   "load": {
+    "avg_mw": 52018.0,
+    "peak_mw": 59795.0,
+    "mom_pct": null
+   },
+   "ihr": null
+  },
+  "PJM": {
+   "label": "PJM",
+   "name_cn": "PJM 互联",
+   "main_hub": "Western",
+   "rt": {
+    "atc": 37.04,
+    "b5x16": null,
+    "b2x16": 39.43,
+    "b7x8": 32.26,
+    "p99": 64.7,
+    "p95": 59.84,
+    "p50": 31.05,
+    "p5": 27.6,
+    "max": 65.87,
+    "min": 26.42,
+    "std": 11.22,
+    "neg_hours": 0,
+    "neg_pct": 0.0,
+    "spike_100_hours": 0,
+    "days": 1,
+    "hours": 24
+   },
+   "rt_prev": null,
+   "da": {
+    "atc": 42.74,
+    "b5x16": null,
+    "b2x16": 45.34,
+    "b7x8": 37.53,
+    "p99": 70.88,
+    "p95": 58.94,
+    "p50": 38.19,
+    "p5": 33.57,
+    "max": 74.25,
+    "min": 32.71,
+    "std": 10.16,
+    "neg_hours": 0,
+    "neg_pct": 0.0,
+    "spike_100_hours": 0,
+    "days": 1,
+    "hours": 24
+   },
+   "rt_mom_pct": null,
+   "dart_avg": 5.7,
+   "bess": {
+    "tb2_month": 0.05,
+    "tb2_30d": 1.61,
+    "tb4_month": 0.08,
+    "tb4_30d": 2.52,
+    "days": 1
+   },
+   "capture": {
+    "wind": null,
+    "solar": null
+   },
+   "basis": {
+    "pair": "Dominion - Western",
+    "cur_avg": 2.57,
+    "prev_avg": null,
+    "cur_std": 2.89
+   },
+   "fuel_mix": {
+    "share_pct": {}
+   },
+   "load": {
+    "avg_mw": 79462.0,
+    "peak_mw": 83824.0,
+    "mom_pct": null
+   },
+   "ihr": null
+  },
+  "MISO": {
+   "label": "MISO",
+   "name_cn": "中部大陆独立系统运营商",
+   "main_hub": "Indiana",
+   "rt": {
+    "atc": 44.45,
+    "b5x16": null,
+    "b2x16": 48.26,
+    "b7x8": 36.83,
+    "p99": 150.17,
+    "p95": 60.24,
+    "p50": 36.22,
+    "p5": 30.57,
+    "max": 176.86,
+    "min": 30.33,
+    "std": 29.46,
+    "neg_hours": 0,
+    "neg_pct": 0.0,
+    "spike_100_hours": 1,
+    "days": 1,
+    "hours": 24
+   },
+   "rt_prev": null,
+   "da": {
+    "atc": 37.15,
+    "b5x16": null,
+    "b2x16": 39.28,
+    "b7x8": 32.9,
+    "p99": 57.56,
+    "p95": 51.93,
+    "p50": 35.01,
+    "p5": 30.8,
+    "max": 59.06,
+    "min": 30.18,
+    "std": 7.4,
+    "neg_hours": 0,
+    "neg_pct": 0.0,
+    "spike_100_hours": 0,
+    "days": 1,
+    "hours": 24
+   },
+   "rt_mom_pct": null,
+   "dart_avg": -7.3,
+   "bess": {
+    "tb2_month": 0.14,
+    "tb2_30d": 4.23,
+    "tb4_month": 0.17,
+    "tb4_30d": 5.19,
+    "days": 1
+   },
+   "capture": {
+    "wind": null,
+    "solar": null
+   },
+   "basis": {
+    "pair": "Louisiana - Minn.",
+    "cur_avg": 0.58,
+    "prev_avg": null,
+    "cur_std": 4.34
+   },
+   "fuel_mix": {
+    "share_pct": {}
+   },
+   "load": {
+    "avg_mw": 67547.0,
+    "peak_mw": 72313.0,
+    "mom_pct": null
+   },
+   "ihr": null
+  },
+  "NYISO": {
+   "label": "NYISO",
+   "name_cn": "纽约独立系统运营商",
+   "main_hub": "Zone J(NYC)",
+   "rt": {
+    "atc": 33.05,
+    "b5x16": null,
+    "b2x16": 34.3,
+    "b7x8": 30.55,
+    "p99": 45.38,
+    "p95": 42.51,
+    "p50": 30.29,
+    "p5": 26.52,
+    "max": 46.21,
+    "min": 25.55,
+    "std": 5.92,
+    "neg_hours": 0,
+    "neg_pct": 0.0,
+    "spike_100_hours": 0,
+    "days": 1,
+    "hours": 24
+   },
+   "rt_prev": null,
+   "da": {
+    "atc": 35.25,
+    "b5x16": null,
+    "b2x16": 36.49,
+    "b7x8": 32.77,
+    "p99": 52.16,
+    "p95": 50.63,
+    "p50": 33.57,
+    "p5": 25.39,
+    "max": 52.37,
+    "min": 24.9,
+    "std": 8.19,
+    "neg_hours": 0,
+    "neg_pct": 0.0,
+    "spike_100_hours": 0,
+    "days": 1,
+    "hours": 24
+   },
+   "rt_mom_pct": null,
+   "dart_avg": 2.2,
+   "bess": {
+    "tb2_month": 0.02,
+    "tb2_30d": 0.71,
+    "tb4_month": 0.04,
+    "tb4_30d": 1.13,
+    "days": 1
+   },
+   "capture": {
+    "wind": null,
+    "solar": null
+   },
+   "basis": {
+    "pair": "NYC(J) - West(A)",
+    "cur_avg": 1.72,
+    "prev_avg": null,
+    "cur_std": 1.22
+   },
+   "fuel_mix": {
+    "share_pct": {}
+   },
+   "load": {
+    "avg_mw": 13861.0,
+    "peak_mw": 15928.0,
+    "mom_pct": null
+   },
+   "ihr": null
+  },
+  "ISONE": {
+   "label": "ISO-NE",
+   "name_cn": "新英格兰独立系统运营商",
+   "main_hub": "Mass Hub",
+   "rt": {
+    "atc": 33.16,
+    "b5x16": null,
+    "b2x16": 34.06,
+    "b7x8": 31.35,
+    "p99": 53.52,
+    "p95": 47.38,
+    "p50": 30.82,
+    "p5": 22.27,
+    "max": 55.2,
+    "min": 20.97,
+    "std": 9.16,
+    "neg_hours": 0,
+    "neg_pct": 0.0,
+    "spike_100_hours": 0,
+    "days": 1,
+    "hours": 24
+   },
+   "rt_prev": null,
+   "da": {
+    "atc": 37.08,
+    "b5x16": null,
+    "b2x16": 38.35,
+    "b7x8": 34.54,
+    "p99": 54.64,
+    "p95": 53.74,
+    "p50": 35.48,
+    "p5": 24.74,
+    "max": 54.77,
+    "min": 24.65,
+    "std": 10.0,
+    "neg_hours": 0,
+    "neg_pct": 0.0,
+    "spike_100_hours": 0,
+    "days": 1,
+    "hours": 24
+   },
+   "rt_mom_pct": null,
+   "dart_avg": 3.92,
+   "bess": {
+    "tb2_month": 0.04,
+    "tb2_30d": 1.33,
+    "tb4_month": 0.07,
+    "tb4_30d": 2.17,
+    "days": 1
+   },
+   "capture": {
+    "wind": null,
+    "solar": null
+   },
+   "basis": {
+    "pair": "Boston - Maine",
+    "cur_avg": 2.5,
+    "prev_avg": null,
+    "cur_std": 1.13
+   },
+   "fuel_mix": {
+    "share_pct": {}
+   },
+   "load": {
+    "avg_mw": 10236.0,
+    "peak_mw": 12767.0,
+    "mom_pct": null
+   },
+   "ihr": null
+  },
+  "SPP": {
+   "label": "SPP",
+   "name_cn": "西南电力联营",
+   "main_hub": "North",
+   "rt": {
+    "atc": 37.64,
+    "b5x16": null,
+    "b2x16": 40.61,
+    "b7x8": 31.7,
+    "p99": 79.06,
+    "p95": 56.22,
+    "p50": 34.8,
+    "p5": 26.21,
+    "max": 85.57,
+    "min": 25.24,
+    "std": 13.17,
+    "neg_hours": 0,
+    "neg_pct": 0.0,
+    "spike_100_hours": 0,
+    "days": 1,
+    "hours": 24
+   },
+   "rt_prev": null,
+   "da": {
+    "atc": 28.62,
+    "b5x16": null,
+    "b2x16": 29.81,
+    "b7x8": 26.24,
+    "p99": 40.09,
+    "p95": 38.1,
+    "p50": 27.58,
+    "p5": 24.55,
+    "max": 40.44,
+    "min": 22.72,
+    "std": 4.17,
+    "neg_hours": 0,
+    "neg_pct": 0.0,
+    "spike_100_hours": 0,
+    "days": 1,
+    "hours": 24
+   },
+   "rt_mom_pct": null,
+   "dart_avg": -9.02,
+   "bess": {
+    "tb2_month": 0.07,
+    "tb2_30d": 2.1,
+    "tb4_month": 0.1,
+    "tb4_30d": 2.98,
+    "days": 1
+   },
+   "capture": {
+    "wind": null,
+    "solar": null
+   },
+   "basis": {
+    "pair": "South - North",
+    "cur_avg": -2.43,
+    "prev_avg": null,
+    "cur_std": 4.02
+   },
+   "fuel_mix": {
+    "share_pct": {}
+   },
+   "load": {
+    "avg_mw": 31982.0,
+    "peak_mw": 33725.0,
+    "mom_pct": null
+   },
+   "ihr": null
+  }
+ },
+ "overview": [
+  {
+   "iso": "CAISO",
+   "label": "CAISO",
+   "main_hub": "SP15",
+   "rt_atc": 45.82,
+   "rt_mom_pct": null,
+   "rt_b5x16": null,
+   "rt_b7x8": 50.79,
+   "rt_p95": 56.7,
+   "rt_p5": 34.58,
+   "rt_neg_h": 0,
+   "rt_neg_pct": 0.0,
+   "rt_spike_h": 0,
+   "dart_avg": 1.43,
+   "ihr": null,
+   "load_avg_mw": 21166.0,
+   "load_mom_pct": null,
+   "wind_cap": null,
+   "wind_cap_pct": null,
+   "solar_cap": null,
+   "solar_cap_pct": null,
+   "tb2_30d": 0.88,
+   "tb4_30d": 1.48,
+   "tb_days": 1
+  },
+  {
+   "iso": "ERCOT",
+   "label": "ERCOT",
+   "main_hub": "North",
+   "rt_atc": 49.84,
+   "rt_mom_pct": null,
+   "rt_b5x16": null,
+   "rt_b7x8": 42.05,
+   "rt_p95": 105.29,
+   "rt_p5": 34.64,
+   "rt_neg_h": 0,
+   "rt_neg_pct": 0.0,
+   "rt_spike_h": 2,
+   "dart_avg": -8.35,
+   "ihr": null,
+   "load_avg_mw": 52018.0,
+   "load_mom_pct": null,
+   "wind_cap": null,
+   "wind_cap_pct": null,
+   "solar_cap": null,
+   "solar_cap_pct": null,
+   "tb2_30d": 3.6,
+   "tb4_30d": 5.35,
+   "tb_days": 1
+  },
+  {
+   "iso": "PJM",
+   "label": "PJM",
+   "main_hub": "Western",
+   "rt_atc": 37.04,
+   "rt_mom_pct": null,
+   "rt_b5x16": null,
+   "rt_b7x8": 32.26,
+   "rt_p95": 59.84,
+   "rt_p5": 27.6,
+   "rt_neg_h": 0,
+   "rt_neg_pct": 0.0,
+   "rt_spike_h": 0,
+   "dart_avg": 5.7,
+   "ihr": null,
+   "load_avg_mw": 79462.0,
+   "load_mom_pct": null,
+   "wind_cap": null,
+   "wind_cap_pct": null,
+   "solar_cap": null,
+   "solar_cap_pct": null,
+   "tb2_30d": 1.61,
+   "tb4_30d": 2.52,
+   "tb_days": 1
+  },
+  {
+   "iso": "MISO",
+   "label": "MISO",
+   "main_hub": "Indiana",
+   "rt_atc": 44.45,
+   "rt_mom_pct": null,
+   "rt_b5x16": null,
+   "rt_b7x8": 36.83,
+   "rt_p95": 60.24,
+   "rt_p5": 30.57,
+   "rt_neg_h": 0,
+   "rt_neg_pct": 0.0,
+   "rt_spike_h": 1,
+   "dart_avg": -7.3,
+   "ihr": null,
+   "load_avg_mw": 67547.0,
+   "load_mom_pct": null,
+   "wind_cap": null,
+   "wind_cap_pct": null,
+   "solar_cap": null,
+   "solar_cap_pct": null,
+   "tb2_30d": 4.23,
+   "tb4_30d": 5.19,
+   "tb_days": 1
+  },
+  {
+   "iso": "NYISO",
+   "label": "NYISO",
+   "main_hub": "Zone J(NYC)",
+   "rt_atc": 33.05,
+   "rt_mom_pct": null,
+   "rt_b5x16": null,
+   "rt_b7x8": 30.55,
+   "rt_p95": 42.51,
+   "rt_p5": 26.52,
+   "rt_neg_h": 0,
+   "rt_neg_pct": 0.0,
+   "rt_spike_h": 0,
+   "dart_avg": 2.2,
+   "ihr": null,
+   "load_avg_mw": 13861.0,
+   "load_mom_pct": null,
+   "wind_cap": null,
+   "wind_cap_pct": null,
+   "solar_cap": null,
+   "solar_cap_pct": null,
+   "tb2_30d": 0.71,
+   "tb4_30d": 1.13,
+   "tb_days": 1
+  },
+  {
+   "iso": "ISONE",
+   "label": "ISO-NE",
+   "main_hub": "Mass Hub",
+   "rt_atc": 33.16,
+   "rt_mom_pct": null,
+   "rt_b5x16": null,
+   "rt_b7x8": 31.35,
+   "rt_p95": 47.38,
+   "rt_p5": 22.27,
+   "rt_neg_h": 0,
+   "rt_neg_pct": 0.0,
+   "rt_spike_h": 0,
+   "dart_avg": 3.92,
+   "ihr": null,
+   "load_avg_mw": 10236.0,
+   "load_mom_pct": null,
+   "wind_cap": null,
+   "wind_cap_pct": null,
+   "solar_cap": null,
+   "solar_cap_pct": null,
+   "tb2_30d": 1.33,
+   "tb4_30d": 2.17,
+   "tb_days": 1
+  },
+  {
+   "iso": "SPP",
+   "label": "SPP",
+   "main_hub": "North",
+   "rt_atc": 37.64,
+   "rt_mom_pct": null,
+   "rt_b5x16": null,
+   "rt_b7x8": 31.7,
+   "rt_p95": 56.22,
+   "rt_p5": 26.21,
+   "rt_neg_h": 0,
+   "rt_neg_pct": 0.0,
+   "rt_spike_h": 0,
+   "dart_avg": -9.02,
+   "ihr": null,
+   "load_avg_mw": 31982.0,
+   "load_mom_pct": null,
+   "wind_cap": null,
+   "wind_cap_pct": null,
+   "solar_cap": null,
+   "solar_cap_pct": null,
+   "tb2_30d": 2.1,
+   "tb4_30d": 2.98,
+   "tb_days": 1
+  }
+ ],
+ "highlights": [
+  "**价格格局**：2026-10 全美月均 RT 电价最高为 **ERCOT**（49.84 $/MWh），最低为 **NYISO**（33.05 $/MWh）。",
+  "**储能套利空间**：本月 4 小时储能理论套利收益最高出现在 **ERCOT**（折合 **5.35 $/kW·30天**，按 85% RTE 计）。"
+ ]
+}
