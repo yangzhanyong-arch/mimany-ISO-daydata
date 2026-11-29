@@ -1,0 +1,88 @@
+name: monthly-iso-report
+
+# Generates the institutional US ISO monthly report on the 3rd of every month:
+#   06:00 UTC on day 3 = 14:00 Beijing Time on the 3rd
+#   (By day 3, D-2 is day 1 of the new month, ensuring full previous month RT & mix settlement.)
+on:
+  schedule:
+    - cron: "0 6 3 * *"
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "Target month YYYY-MM (empty = previous calendar month in Beijing)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths:
+      - "report/monthly_report.py"
+      - ".github/workflows/monthly.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monthly-iso-report
+  cancel-in-progress: false
+
+jobs:
+  monthly-report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Chinese fonts (Ubuntu)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-wqy-microhei fontconfig
+          sudo fc-cache -fv
+          rm -rf ~/.cache/matplotlib
+
+      - name: Install Python dependencies
+        run: pip install pandas numpy matplotlib requests
+
+      - name: Generate monthly report & charts
+        id: build
+        env:
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+          IN_MONTH: ${{ github.event.inputs.month }}
+        run: |
+          TARGET_MONTH="${IN_MONTH:-$(TZ=Asia/Shanghai date -d "$(TZ=Asia/Shanghai date +%Y-%m-01) -1 day" +%Y-%m)}"
+          echo "target_month=$TARGET_MONTH" >> "$GITHUB_OUTPUT"
+          python report/monthly_report.py --data data --month "$TARGET_MONTH" --out "reports/monthly/$TARGET_MONTH"
+
+      - name: Publish to GitHub Step Summary
+        if: always() && steps.build.outputs.target_month != ''
+        env:
+          TARGET_MONTH: ${{ steps.build.outputs.target_month }}
+        run: |
+          MD="reports/monthly/$TARGET_MONTH/monthly_report.md"
+          if [ -f "$MD" ]; then
+            cat "$MD" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload monthly report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: monthly-report-${{ steps.build.outputs.target_month }}
+          path: reports/monthly/${{ steps.build.outputs.target_month }}/
+          retention-days: 90
+
+      - name: Commit monthly report (permanently kept)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A reports/monthly
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "monthly-report: ${{ steps.build.outputs.target_month }} run ${GITHUB_RUN_NUMBER}"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
