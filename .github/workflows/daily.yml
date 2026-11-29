@@ -114,9 +114,9 @@ jobs:
               print("::warning::Datasets still failing -> " + " | ".join(any_bad))
           EOF
 
-      - name: Prune old data (keep latest 60 days)
+      - name: Prune old data (keep latest 120 days)
         run: |
-          ls -1d data/20??-??-?? 2>/dev/null | sort | head -n -60 | xargs -r rm -rf
+          ls -1d data/20??-??-?? 2>/dev/null | sort | head -n -120 | xargs -r rm -rf
 
       - name: Commit data
         if: always()
