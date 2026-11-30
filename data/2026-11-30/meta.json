@@ -3,7 +3,7 @@
   "da_day": "2026-11-30",
   "da_prev_day": "2026-11-29",
   "rt_day": "2026-11-28",
-  "generated_at_utc": "2026-11-30T03:54:20Z",
+  "generated_at_utc": "2026-11-30T08:37:17Z",
   "gridstatus_version": "0.37.0",
   "timezones": {
     "CAISO": "US/Pacific",
@@ -62,7 +62,7 @@
   "rows": {
     "prices": 2784,
     "as_prices": 3576,
-    "load": 480,
+    "load": 504,
     "fuel_mix": 1632,
     "gas_prices": 1
   },
@@ -383,51 +383,52 @@
       "da_lmp_D": {
         "ok": true,
         "rows": 48,
-        "seconds": 4.4
+        "seconds": 3.7
       },
       "da_lmp_D-1": {
         "ok": true,
         "rows": 48,
-        "seconds": 4.0
+        "seconds": 3.7
       },
       "da_lmp_D-2": {
         "ok": true,
         "rows": 48,
-        "seconds": 3.7
+        "seconds": 4.1
       },
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 48,
-        "seconds": 241.7
+        "seconds": 260.2
       },
       "as_da_D": {
         "ok": true,
         "rows": 168,
-        "seconds": 0.3
+        "seconds": 0.7
       },
       "as_da_D-1": {
         "ok": true,
         "rows": 168,
-        "seconds": 0.3
+        "seconds": 0.4
       },
       "load_forecast_D": {
-        "ok": false,
-        "error": "NoDataFoundException: No load forecast by BAA data found for 2026-11-30"
-      },
-      "load_forecast_D-2": {
         "ok": true,
         "rows": 24,
         "seconds": 0.4
       },
-      "load_actual_D-2": {
+      "load_forecast_D-2": {
         "ok": true,
         "rows": 24,
         "seconds": 0.3
       },
+      "load_actual_D-2": {
+        "ok": true,
+        "rows": 24,
+        "seconds": 0.4
+      },
       "fuel_mix_D-2": {
         "ok": true,
         "rows": 264,
-        "seconds": 27.0
+        "seconds": 23.7
       }
     }
   },
@@ -449,6 +450,12 @@
         "MISO",
         "NYISO",
         "ISONE",
+        "SPP"
+      ]
+    },
+    {
+      "at_utc": "2026-11-30T08:37:17Z",
+      "isos": [
         "SPP"
       ]
     }
