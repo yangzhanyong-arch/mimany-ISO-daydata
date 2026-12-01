@@ -1,14 +1,16 @@
 name: weekly-iso-report
 
-# Generates the US ISO weekly report every Monday afternoon Beijing Time:
-#   06:00 UTC Monday = 14:00 Beijing Time Monday
+# Generates the US ISO weekly report every Tuesday morning Beijing Time:
+#   01:00 UTC Tuesday = 09:00 Beijing Time Tuesday
+#   (Runs right after Tuesday 06:47/08:17 BJT daily fetch finishes Sunday's settled RT data,
+#    ensuring a complete Mon 00:00 -> Sun 24:00 review week across all 7 ISOs.)
 on:
   schedule:
     - cron: "0 1 * * 2"
   workflow_dispatch:
     inputs:
       date:
-        description: "Monday report date D (YYYY-MM-DD, Beijing). Empty = today in Beijing"
+        description: "Report date D (YYYY-MM-DD, Beijing). Empty = today in Beijing"
         required: false
         default: ""
   push:
