@@ -332,48 +332,62 @@ def chart_mix_share(mix_rows, title_range, path):
     _finish(fig, path)
 
 
-def chart_iso_weekly(iso, pr_sub, fm_sub, ld_sub, hub, path):
-    fig, axes = plt.subplots(2, 1, figsize=(7.0, 3.8), layout="constrained", sharex=False)
+def chart_iso_weekly(iso, pr_sub, fm_sub, ld_sub, hub, w_days, path):
+    fig, axes = plt.subplots(2, 1, figsize=(7.0, 3.8), layout="constrained", sharex=True)
     label = ISO_INFO[iso]["label"]
     hub_lb = HUB_LABELS.get(hub, hub)
 
-    # Top: 168h DA vs RT prices
+    def _local_dt(df):
+        if df.empty:
+            return df
+        d = df.copy()
+        d["local_ts"] = pd.to_datetime(d["day"]) + pd.to_timedelta(d["he"] - 1, unit="h")
+        return d.sort_values("local_ts")
+
+    x_start = pd.Timestamp(w_days[0])
+    x_end = pd.Timestamp(w_days[-1]) + pd.Timedelta(days=1)  # 周日 24:00 = 下周一 00:00
+
+    # Top: 168h DA vs RT prices (local time)
     ax = axes[0]
-    ax.set_title(f"{label} ({hub_lb}) — 过去7天逐小时日前 vs 实时电价（$/MWh）", loc="left")
-    da = pr_sub[(pr_sub.market == "DA") & (pr_sub.location == hub)].sort_values("ts")
-    rt = pr_sub[(pr_sub.market == "RT") & (pr_sub.location == hub)].sort_values("ts")
+    ax.set_title(f"{label} ({hub_lb}) — 本周逐小时日前 vs 实时电价（当地时间，$/MWh）", loc="left")
+    da = _local_dt(pr_sub[(pr_sub.market == "DA") & (pr_sub.location == hub)])
+    rt = _local_dt(pr_sub[(pr_sub.market == "RT") & (pr_sub.location == hub)])
     if da.empty and rt.empty:
         ax.text(0.5, 0.5, "电价数据暂缺", ha="center", va="center", color=MUTED, transform=ax.transAxes)
     else:
         if not da.empty:
-            ax.plot(da["ts"], da["value"], color="#7c7b75", linewidth=1.1, label="日前(DA)")
+            ax.plot(da["local_ts"], da["value"], color="#7c7b75", linewidth=1.1, label="日前(DA)")
         if not rt.empty:
-            ax.plot(rt["ts"], rt["value"], color=PALETTE[0], linewidth=1.25, alpha=0.92, label="实时(RT)")
+            ax.plot(rt["local_ts"], rt["value"], color=PALETTE[0], linewidth=1.25, alpha=0.92, label="实时(RT)")
         ax.axhline(0, color=INK2, linewidth=0.6)
-        ax.xaxis.set_major_formatter(mdates.DateFormatter("%m-%d"))
         ax.set_ylabel("$/MWh")
         ax.legend(loc="upper right", ncol=2)
 
-    # Bottom: 168h Fuel Mix + Net Load
+    # Bottom: 168h Fuel Mix + Actual Load (local time)
     ax2 = axes[1]
-    ax2.set_title(f"{label} — 过去7天电源结构与负荷/净负荷走势（MW）", loc="left")
+    ax2.set_title(f"{label} — 本周电源结构与实际负荷走势（当地时间，MW）", loc="left")
     if fm_sub.empty and ld_sub.empty:
         ax2.text(0.5, 0.5, "电源结构与负荷数据暂缺", ha="center", va="center", color=MUTED, transform=ax2.transAxes)
     else:
-        if not fm_sub.empty:
-            piv = fm_sub.pivot_table(index="ts", columns="group", values="value", aggfunc="sum").sort_index().fillna(0)
-            cols = [c for c in FUEL_ORDER if c in piv.columns and (piv[c] >= 0).all() and piv[c].sum() > 0]
-            if cols:
-                ax2.stackplot(piv.index, [piv[c].values for c in cols], labels=cols,
-                              colors=[FUEL_COLORS.get(c, "#ccc") for c in cols], alpha=0.8)
-        if not ld_sub.empty:
-            ac = ld_sub[ld_sub.kind == "actual"].sort_values("ts")
-            if not ac.empty:
-                ax2.plot(ac["ts"], ac["value"], color=INK, linewidth=1.2, label="实际负荷")
-        ax2.xaxis.set_major_formatter(mdates.DateFormatter("%m-%d"))
+        fm_loc = _local_dt(fm_sub)
+        if not fm_loc.empty:
+            piv = fm_loc.pivot_table(index="local_ts", columns="group", values="value", aggfunc="sum").sort_index().fillna(0)
+            gen_cols = [c for c in ["核电", "燃煤", "水电", "天然气", "风电", "光伏", "其他"]
+                        if c in piv.columns and piv[c].clip(lower=0).sum() > 0]
+            if gen_cols:
+                ax2.stackplot(piv.index, [piv[c].clip(lower=0).values for c in gen_cols], labels=gen_cols,
+                              colors=[FUEL_COLORS.get(c, "#ccc") for c in gen_cols], alpha=0.82)
+        ld_loc = _local_dt(ld_sub[ld_sub.kind == "actual"]) if not ld_sub.empty else pd.DataFrame()
+        if not ld_loc.empty:
+            ax2.plot(ld_loc["local_ts"], ld_loc["value"], color=INK, linewidth=1.25, label="实际负荷")
         ax2.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v/1000:,.0f}k"))
         ax2.set_ylabel("MW")
         ax2.legend(loc="upper right", ncol=5, fontsize=6.5)
+
+    for a in axes:
+        a.set_xlim(x_start, x_end)
+        a.xaxis.set_major_locator(mdates.DayLocator())
+        a.xaxis.set_major_formatter(mdates.DateFormatter("%m-%d"))
 
     _finish(fig, path)
 
@@ -684,9 +698,9 @@ def build(args):
             "ren_share_pct": mix_block["ren_share_pct"] if mix_block else None,
         })
 
-        chart_iso_weekly(
+       chart_iso_weekly(
             iso, pr_iso[pr_iso.day.isin(w_days)], fm_iso,
-            ld_iso[ld_iso.day.isin(w_days)], main_hub,
+            ld_iso[ld_iso.day.isin(w_days)], main_hub, w_days,
             os.path.join(out, "charts", f"{iso}_weekly.png"),
         )
 
