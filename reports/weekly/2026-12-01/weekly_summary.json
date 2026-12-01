@@ -1,6 +1,6 @@
 {
  "report_date": "2026-12-01",
- "generated_at_bj": "2026-12-01 02:22",
+ "generated_at_bj": "2026-12-01 15:44",
  "chart_font": "WenQuanYi Micro Hei",
  "review_week": {
   "start": "2026-11-23",
@@ -28,6 +28,10 @@
    "2026-11-22"
   ]
  },
+ "early_week_days": [
+  "2026-11-30",
+  "2026-12-01"
+ ],
  "isos": {
   "CAISO": {
    "label": "CAISO",
@@ -953,64 +957,64 @@
    "iso": "CAISO",
    "label": "CAISO",
    "main_hub": "SP15",
-   "sun_da_avg": 36.28,
-   "mon_da_avg": null,
-   "mon_vs_last_da_pct": null,
-   "mon_load_peak_mw": null
+   "day1_da_avg": 36.28,
+   "day2_da_avg": null,
+   "open_vs_last_da_pct": 6.3,
+   "new_load_peak_mw": 27662.0
   },
   {
    "iso": "ERCOT",
    "label": "ERCOT",
    "main_hub": "North",
-   "sun_da_avg": 15.24,
-   "mon_da_avg": null,
-   "mon_vs_last_da_pct": null,
-   "mon_load_peak_mw": null
+   "day1_da_avg": 15.24,
+   "day2_da_avg": null,
+   "open_vs_last_da_pct": -46.4,
+   "new_load_peak_mw": 57601.0
   },
   {
    "iso": "PJM",
    "label": "PJM",
    "main_hub": "Western",
-   "sun_da_avg": 41.85,
-   "mon_da_avg": null,
-   "mon_vs_last_da_pct": null,
-   "mon_load_peak_mw": null
+   "day1_da_avg": 41.85,
+   "day2_da_avg": null,
+   "open_vs_last_da_pct": -15.7,
+   "new_load_peak_mw": 103977.0
   },
   {
    "iso": "MISO",
    "label": "MISO",
    "main_hub": "Indiana",
-   "sun_da_avg": 45.44,
-   "mon_da_avg": null,
-   "mon_vs_last_da_pct": null,
-   "mon_load_peak_mw": null
+   "day1_da_avg": 45.44,
+   "day2_da_avg": null,
+   "open_vs_last_da_pct": 19.0,
+   "new_load_peak_mw": 85190.0
   },
   {
    "iso": "NYISO",
    "label": "NYISO",
    "main_hub": "Zone J(NYC)",
-   "sun_da_avg": 37.68,
-   "mon_da_avg": null,
-   "mon_vs_last_da_pct": null,
-   "mon_load_peak_mw": null
+   "day1_da_avg": 37.68,
+   "day2_da_avg": null,
+   "open_vs_last_da_pct": -9.0,
+   "new_load_peak_mw": 18555.0
   },
   {
    "iso": "ISONE",
    "label": "ISO-NE",
    "main_hub": "Mass Hub",
-   "sun_da_avg": 34.82,
-   "mon_da_avg": null,
-   "mon_vs_last_da_pct": null,
-   "mon_load_peak_mw": null
+   "day1_da_avg": 34.82,
+   "day2_da_avg": null,
+   "open_vs_last_da_pct": -19.7,
+   "new_load_peak_mw": 15500.0
   },
   {
    "iso": "SPP",
    "label": "SPP",
    "main_hub": "North",
-   "sun_da_avg": 17.46,
-   "mon_da_avg": null,
-   "mon_vs_last_da_pct": null,
-   "mon_load_peak_mw": null
+   "day1_da_avg": 17.46,
+   "day2_da_avg": null,
+   "open_vs_last_da_pct": -45.5,
+   "new_load_peak_mw": 40490.0
   }
  ],
  "highlights": [
