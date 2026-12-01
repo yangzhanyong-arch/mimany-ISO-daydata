@@ -4,7 +4,7 @@ name: weekly-iso-report
 #   06:00 UTC Monday = 14:00 Beijing Time Monday
 on:
   schedule:
-    - cron: "0 6 * * 1"
+    - cron: "0 1 * * 2"
   workflow_dispatch:
     inputs:
       date:
