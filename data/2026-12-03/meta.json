@@ -3,7 +3,7 @@
   "da_day": "2026-12-03",
   "da_prev_day": "2026-12-02",
   "rt_day": "2026-12-01",
-  "generated_at_utc": "2026-12-02T18:18:35Z",
+  "generated_at_utc": "2026-12-02T21:49:16Z",
   "gridstatus_version": "0.37.0",
   "timezones": {
     "CAISO": "US/Pacific",
@@ -60,8 +60,8 @@
     ]
   },
   "rows": {
-    "prices": 2208,
-    "as_prices": 3000,
+    "prices": 2784,
+    "as_prices": 3576,
     "load": 480,
     "fuel_mix": 1632,
     "gas_prices": 1
@@ -69,43 +69,44 @@
   "status": {
     "CAISO": {
       "da_lmp_D": {
-        "ok": false,
-        "error": "ValueError: No objects to concatenate"
-      },
-      "da_lmp_D-1": {
         "ok": true,
         "rows": 72,
         "seconds": 5.8
       },
+      "da_lmp_D-1": {
+        "ok": true,
+        "rows": 72,
+        "seconds": 5.7
+      },
       "da_lmp_D-2": {
         "ok": true,
         "rows": 72,
-        "seconds": 5.9
+        "seconds": 5.5
       },
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 72,
-        "seconds": 6.2
+        "seconds": 6.1
       },
       "as_da_D-1_D": {
         "ok": true,
-        "rows": 96,
-        "seconds": 9.1
+        "rows": 192,
+        "seconds": 8.8
       },
       "load_forecast_D": {
         "ok": true,
         "rows": 24,
-        "seconds": 4.6
+        "seconds": 4.5
       },
       "load_forecast_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 4.6
+        "seconds": 4.4
       },
       "load_actual_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.6
+        "seconds": 0.4
       },
       "fuel_mix_D-2": {
         "ok": true,
@@ -115,42 +116,44 @@
       "gas_D-2": {
         "ok": true,
         "rows": 1,
-        "seconds": 4.6
+        "seconds": 4.5
       }
     },
     "ERCOT": {
       "da_lmp_D": {
-        "ok": false,
-        "error": "NoDataFoundException: No documents found with the given parameters: {'report_type_id': 12331, 'date': Timestamp('2026-12-02 00:00:00-0600', tz='US/Central'), 'published_after': None, 'published_before': None, 'friendly_name_timestamp_after': None, 'friendly_name_timestamp_before': None, 'constructed_name_contains': 'csv.zip', 'extension': None, 'verbose': False, 'base_url': 'www.ercot.com', 'request_kwargs': None, 'ses"
+        "ok": true,
+        "rows": 120,
+        "seconds": 3.7
       },
       "da_lmp_D-1": {
         "ok": true,
         "rows": 120,
-        "seconds": 0.4
+        "seconds": 4.8
       },
       "da_lmp_D-2": {
         "ok": true,
         "rows": 120,
-        "seconds": 1.8
+        "seconds": 17.1
       },
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 120,
-        "seconds": 38.1
+        "seconds": 64.1
       },
       "as_da_D": {
-        "ok": false,
-        "error": "NoDataFoundException: No documents found with the given parameters: {'report_type_id': 12329, 'date': Timestamp('2026-12-02 00:00:00-0600', tz='US/Central'), 'published_after': None, 'published_before': None, 'friendly_name_timestamp_after': None, 'friendly_name_timestamp_before': None, 'constructed_name_contains': 'csv.zip', 'extension': None, 'verbose': False, 'base_url': 'www.ercot.com', 'request_kwargs': None, 'ses"
+        "ok": true,
+        "rows": 120,
+        "seconds": 0.6
       },
       "as_da_D-1": {
         "ok": true,
         "rows": 120,
-        "seconds": 0.7
+        "seconds": 0.4
       },
       "as_rt_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 38.2
+        "seconds": 39.6
       },
       "load_forecast_D": {
         "ok": true,
@@ -165,7 +168,7 @@
       "load_actual_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.2
+        "seconds": 0.9
       },
       "fuel_mix_D-2": {
         "ok": true,
@@ -175,58 +178,61 @@
     },
     "PJM": {
       "da_lmp_D": {
-        "ok": false,
-        "error": "NoDataFoundException: No data found for da_hrl_lmps"
+        "ok": true,
+        "rows": 120,
+        "seconds": 26.9
       },
       "da_lmp_D-1": {
         "ok": true,
         "rows": 120,
-        "seconds": 12.2
+        "seconds": 19.2
       },
       "da_lmp_D-2": {
         "ok": true,
         "rows": 120,
-        "seconds": 23.6
+        "seconds": 39.3
       },
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 120,
-        "seconds": 15.7
+        "seconds": 22.5
       },
       "as_da_D": {
-        "ok": false,
-        "error": "NoDataFoundException: No data found for da_reserve_market_results"
+        "ok": true,
+        "rows": 120,
+        "seconds": 1.0
       },
       "as_da_D-1": {
         "ok": true,
         "rows": 120,
-        "seconds": 0.6
+        "seconds": 1.6
       },
       "load_forecast_D": {
         "ok": true,
         "rows": 24,
-        "seconds": 3.0
+        "seconds": 4.2
       },
       "load_forecast_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 1.3
+        "seconds": 1.0
       },
       "load_actual_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 2.9
+        "seconds": 1.6
       },
       "fuel_mix_D-2": {
         "ok": true,
         "rows": 240,
-        "seconds": 0.7
+        "seconds": 1.8
       }
     },
     "MISO": {
       "da_lmp_D": {
-        "ok": false,
-        "error": "HTTPError: HTTP Error 404: The specified blob does not exist."
+        "ok": true,
+        "rows": 120,
+        "seconds": 0.3
       },
       "da_lmp_D-1": {
         "ok": true,
@@ -244,23 +250,24 @@
         "seconds": 0.3
       },
       "as_da_D": {
-        "ok": false,
-        "error": "HTTPError: 404 Client Error: The specified blob does not exist. for url: https://docs.misoenergy.org/marketreports/20261203_asm_exante_damcp.csv"
-      },
-      "as_da_D-1": {
         "ok": true,
         "rows": 72,
         "seconds": 0.6
       },
+      "as_da_D-1": {
+        "ok": true,
+        "rows": 72,
+        "seconds": 0.5
+      },
       "load_forecast_D": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.2
+        "seconds": 0.3
       },
       "load_forecast_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       "load_actual_D-2": {
         "ok": true,
@@ -270,7 +277,7 @@
       "fuel_mix_D-2": {
         "ok": true,
         "rows": 192,
-        "seconds": 0.3
+        "seconds": 0.2
       }
     },
     "NYISO": {
@@ -327,33 +334,34 @@
     },
     "ISONE": {
       "da_lmp_D": {
-        "ok": false,
-        "error": "EmptyDataError: No columns to parse from file"
+        "ok": true,
+        "rows": 96,
+        "seconds": 0.9
       },
       "da_lmp_D-1": {
         "ok": true,
         "rows": 96,
-        "seconds": 1.0
+        "seconds": 0.9
       },
       "da_lmp_D-2": {
         "ok": true,
         "rows": 96,
-        "seconds": 1.0
+        "seconds": 0.9
       },
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 96,
-        "seconds": 2.0
+        "seconds": 1.8
       },
       "as_rt_D-2": {
         "ok": true,
         "rows": 288,
-        "seconds": 2.2
+        "seconds": 0.8
       },
       "load_forecast_D": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       "load_forecast_D-2": {
         "ok": true,
@@ -363,42 +371,44 @@
       "load_actual_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.8
+        "seconds": 0.7
       },
       "fuel_mix_D-2": {
         "ok": true,
         "rows": 264,
-        "seconds": 0.8
+        "seconds": 0.6
       }
     },
     "SPP": {
       "da_lmp_D": {
-        "ok": false,
-        "error": "HTTPError: HTTP Error 404: "
-      },
-      "da_lmp_D-1": {
-        "ok": true,
-        "rows": 48,
-        "seconds": 3.5
-      },
-      "da_lmp_D-2": {
         "ok": true,
         "rows": 48,
         "seconds": 2.9
       },
+      "da_lmp_D-1": {
+        "ok": true,
+        "rows": 48,
+        "seconds": 2.9
+      },
+      "da_lmp_D-2": {
+        "ok": true,
+        "rows": 48,
+        "seconds": 2.8
+      },
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 48,
-        "seconds": 373.7
+        "seconds": 177.5
       },
       "as_da_D": {
-        "ok": false,
-        "error": "HTTPError: HTTP Error 404: "
+        "ok": true,
+        "rows": 168,
+        "seconds": 0.3
       },
       "as_da_D-1": {
         "ok": true,
         "rows": 168,
-        "seconds": 0.4
+        "seconds": 0.2
       },
       "load_forecast_D": {
         "ok": false,
@@ -407,17 +417,17 @@
       "load_forecast_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.7
+        "seconds": 0.3
       },
       "load_actual_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.5
+        "seconds": 0.3
       },
       "fuel_mix_D-2": {
         "ok": true,
         "rows": 264,
-        "seconds": 23.4
+        "seconds": 20.2
       }
     }
   },
@@ -425,7 +435,7 @@
     "CAISO_as_region": "AS_CAISO_EXP",
     "PJM_key_source": "public",
     "PJM_rt_source": "verified",
-    "ISONE_reserve_source": "prelim",
+    "ISONE_reserve_source": "final_public_api",
     "SPP_rt_source": "5-minute interval files",
     "SPP_load_actual_source": "MTLF averaged actual"
   },
@@ -438,6 +448,17 @@
         "PJM",
         "MISO",
         "NYISO",
+        "ISONE",
+        "SPP"
+      ]
+    },
+    {
+      "at_utc": "2026-12-02T21:49:16Z",
+      "isos": [
+        "CAISO",
+        "ERCOT",
+        "PJM",
+        "MISO",
         "ISONE",
         "SPP"
       ]
