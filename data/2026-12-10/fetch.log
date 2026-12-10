@@ -83,3 +83,33 @@
 2026-12-10 10:59:31,010 INFO this run: datasets ok 68/70 | file rows {'prices': 2784, 'as_prices': 3576, 'load': 504, 'fuel_mix': 1248, 'gas_prices': 1}
 2026-12-10 10:59:31,010 INFO   ERCOT still failing: fuel_mix_D-2
 2026-12-10 10:59:31,010 INFO   MISO still failing: fuel_mix_D-2
+2026-12-10 14:32:18,859 INFO report date D=2026-12-10 | DA days 2026-12-08,2026-12-09,2026-12-10 | RT day 2026-12-08 | ISOs ERCOT,MISO
+2026-12-10 14:32:21,793 INFO ERCOT  da_lmp_D               ok  rows=120   2.9s
+2026-12-10 14:32:26,407 INFO ERCOT  da_lmp_D-1             ok  rows=120   4.6s
+2026-12-10 14:32:27,794 INFO ERCOT  da_lmp_D-2             ok  rows=120   1.4s
+2026-12-10 14:33:13,195 INFO ERCOT  rt_lmp_D-2             ok  rows=120   45.4s
+2026-12-10 14:33:13,754 INFO ERCOT  as_da_D                ok  rows=120   0.6s
+2026-12-10 14:33:14,302 INFO ERCOT  as_da_D-1              ok  rows=120   0.5s
+2026-12-10 14:33:54,276 INFO ERCOT  as_rt_D-2              ok  rows=24    40.0s
+2026-12-10 14:33:54,564 INFO ERCOT  load_forecast_D        ok  rows=24    0.3s
+2026-12-10 14:33:54,880 INFO ERCOT  load_actual_D-2        ok  rows=24    0.3s
+2026-12-10 14:33:54,881 WARNING ERCOT  fuel_mix_D-2           attempt 1 failed: NotSupported: 
+2026-12-10 14:34:14,882 WARNING ERCOT  fuel_mix_D-2           attempt 2 failed: NotSupported: 
+2026-12-10 14:34:14,882 ERROR ERCOT  fuel_mix_D-2           FAILED
+2026-12-10 14:34:14,882 INFO ERCOT done in 116s
+2026-12-10 14:34:15,320 INFO MISO   da_lmp_D               ok  rows=120   0.4s
+2026-12-10 14:34:15,806 INFO MISO   da_lmp_D-1             ok  rows=120   0.5s
+2026-12-10 14:34:16,213 INFO MISO   da_lmp_D-2             ok  rows=120   0.4s
+2026-12-10 14:34:16,733 INFO MISO   rt_lmp_D-2             ok  rows=120   0.5s
+2026-12-10 14:34:17,099 INFO MISO   as_da_D                ok  rows=72    0.4s
+2026-12-10 14:34:17,614 INFO MISO   as_da_D-1              ok  rows=72    0.5s
+2026-12-10 14:34:17,885 INFO MISO   load_forecast_D        ok  rows=24    0.3s
+2026-12-10 14:34:17,973 INFO MISO   load_forecast_D-2      ok  rows=24    0.1s
+2026-12-10 14:34:18,102 INFO MISO   load_actual_D-2        ok  rows=24    0.1s
+2026-12-10 14:34:18,103 WARNING MISO   fuel_mix_D-2           attempt 1 failed: NotSupported: Only 'latest', 'today', and yesterday's date are supported
+2026-12-10 14:34:38,105 WARNING MISO   fuel_mix_D-2           attempt 2 failed: NotSupported: Only 'latest', 'today', and yesterday's date are supported
+2026-12-10 14:34:38,105 ERROR MISO   fuel_mix_D-2           FAILED
+2026-12-10 14:34:38,105 INFO MISO done in 23s
+2026-12-10 14:34:38,175 INFO this run: datasets ok 19/21 | file rows {'prices': 2784, 'as_prices': 3576, 'load': 504, 'fuel_mix': 1248, 'gas_prices': 1}
+2026-12-10 14:34:38,175 INFO   ERCOT still failing: fuel_mix_D-2
+2026-12-10 14:34:38,175 INFO   MISO still failing: fuel_mix_D-2
