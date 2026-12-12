@@ -83,3 +83,41 @@
 2026-12-12 12:08:55,981 INFO this run: datasets ok 68/70 | file rows {'prices': 2776, 'as_prices': 3576, 'load': 504, 'fuel_mix': 1248, 'gas_prices': 1}
 2026-12-12 12:08:55,981 INFO   ERCOT still failing: fuel_mix_D-2
 2026-12-12 12:08:55,981 INFO   MISO still failing: fuel_mix_D-2
+2026-12-12 14:51:55,395 INFO report date D=2026-12-12 | DA days 2026-12-10,2026-12-11,2026-12-12 | RT day 2026-12-10 | ISOs ERCOT,MISO
+2026-12-12 14:57:55,454 WARNING ERCOT  da_lmp_D               attempt 1 failed: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-12 15:04:15,454 WARNING ERCOT  da_lmp_D               attempt 2 failed: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-12 15:11:15,454 WARNING ERCOT  da_lmp_D               attempt 3 failed: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-12 15:11:15,454 ERROR ERCOT  da_lmp_D               FAILED
+2026-12-12 15:17:15,460 WARNING ERCOT  da_lmp_D-1             attempt 1 failed: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-12 15:23:35,854 WARNING ERCOT  da_lmp_D-1             attempt 2 failed: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-12 15:30:35,860 WARNING ERCOT  da_lmp_D-1             attempt 3 failed: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-12 15:30:35,860 ERROR ERCOT  da_lmp_D-1             FAILED
+2026-12-12 15:33:16,580 WARNING ERCOT  da_lmp_D-2             attempt 1 failed: HTTPError: 503 Server Error: Service Unavailable for url: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=12331&_1797089435
+2026-12-12 15:33:36,790 WARNING ERCOT  da_lmp_D-2             attempt 2 failed: HTTPError: 503 Server Error: Service Unavailable for url: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=12331&_1797089616
+2026-12-12 15:34:38,506 INFO ERCOT  da_lmp_D-2             ok  rows=120   1.7s
+2026-12-12 15:34:42,106 INFO ERCOT  rt_lmp_D-2             ok  rows=120   3.6s
+2026-12-12 15:34:42,376 INFO ERCOT  as_da_D                ok  rows=120   0.3s
+2026-12-12 15:34:42,646 INFO ERCOT  as_da_D-1              ok  rows=120   0.3s
+2026-12-12 15:35:43,902 INFO ERCOT  as_rt_D-2              ok  rows=24    61.3s
+2026-12-12 15:35:47,727 INFO ERCOT  load_forecast_D        ok  rows=24    3.8s
+2026-12-12 15:35:48,255 INFO ERCOT  load_actual_D-2        ok  rows=24    0.5s
+2026-12-12 15:35:48,257 WARNING ERCOT  fuel_mix_D-2           attempt 1 failed: NotSupported: 
+2026-12-12 15:36:08,258 WARNING ERCOT  fuel_mix_D-2           attempt 2 failed: NotSupported: 
+2026-12-12 15:36:08,258 ERROR ERCOT  fuel_mix_D-2           FAILED
+2026-12-12 15:36:08,258 INFO ERCOT done in 2653s
+2026-12-12 15:36:09,013 INFO MISO   da_lmp_D               ok  rows=120   0.8s
+2026-12-12 15:36:09,412 INFO MISO   da_lmp_D-1             ok  rows=120   0.4s
+2026-12-12 15:36:09,813 INFO MISO   da_lmp_D-2             ok  rows=120   0.4s
+2026-12-12 15:36:10,192 INFO MISO   rt_lmp_D-2             ok  rows=120   0.4s
+2026-12-12 15:36:10,523 INFO MISO   as_da_D                ok  rows=72    0.3s
+2026-12-12 15:36:10,836 INFO MISO   as_da_D-1              ok  rows=72    0.3s
+2026-12-12 15:36:10,906 INFO MISO   load_forecast_D        ok  rows=24    0.1s
+2026-12-12 15:36:10,957 INFO MISO   load_forecast_D-2      ok  rows=24    0.1s
+2026-12-12 15:36:11,033 INFO MISO   load_actual_D-2        ok  rows=24    0.1s
+2026-12-12 15:36:11,034 WARNING MISO   fuel_mix_D-2           attempt 1 failed: NotSupported: Only 'latest', 'today', and yesterday's date are supported
+2026-12-12 15:36:31,035 WARNING MISO   fuel_mix_D-2           attempt 2 failed: NotSupported: Only 'latest', 'today', and yesterday's date are supported
+2026-12-12 15:36:31,036 ERROR MISO   fuel_mix_D-2           FAILED
+2026-12-12 15:36:31,036 INFO MISO done in 23s
+2026-12-12 15:36:31,103 INFO this run: datasets ok 17/21 | file rows {'prices': 2776, 'as_prices': 3576, 'load': 504, 'fuel_mix': 1248, 'gas_prices': 1}
+2026-12-12 15:36:31,103 INFO   ERCOT still failing: fuel_mix_D-2
+2026-12-12 15:36:31,103 INFO   MISO still failing: fuel_mix_D-2
