@@ -88,3 +88,49 @@
 2026-12-14 10:27:39,082 INFO   ERCOT still failing: fuel_mix_D-2
 2026-12-14 10:27:39,082 INFO   PJM still failing: as_da_D
 2026-12-14 10:27:39,082 INFO   MISO still failing: fuel_mix_D-2
+2026-12-14 14:17:25,807 INFO report date D=2026-12-14 | DA days 2026-12-12,2026-12-13,2026-12-14 | RT day 2026-12-12 | ISOs ERCOT,PJM,MISO
+2026-12-14 14:17:26,831 INFO ERCOT  da_lmp_D               ok  rows=120   1.0s
+2026-12-14 14:17:27,425 INFO ERCOT  da_lmp_D-1             ok  rows=120   0.6s
+2026-12-14 14:17:28,951 INFO ERCOT  da_lmp_D-2             ok  rows=120   1.5s
+2026-12-14 14:17:40,637 INFO ERCOT  rt_lmp_D-2             ok  rows=120   11.7s
+2026-12-14 14:17:41,342 INFO ERCOT  as_da_D                ok  rows=120   0.7s
+2026-12-14 14:17:41,744 INFO ERCOT  as_da_D-1              ok  rows=120   0.4s
+2026-12-14 14:18:10,982 INFO ERCOT  as_rt_D-2              ok  rows=24    29.2s
+2026-12-14 14:18:12,338 INFO ERCOT  load_forecast_D        ok  rows=24    1.4s
+2026-12-14 14:18:12,586 INFO ERCOT  load_actual_D-2        ok  rows=24    0.2s
+2026-12-14 14:18:12,588 WARNING ERCOT  fuel_mix_D-2           attempt 1 failed: NotSupported: 
+2026-12-14 14:18:32,589 WARNING ERCOT  fuel_mix_D-2           attempt 2 failed: NotSupported: 
+2026-12-14 14:18:32,589 ERROR ERCOT  fuel_mix_D-2           FAILED
+2026-12-14 14:18:32,589 INFO ERCOT done in 67s
+2026-12-14 14:18:36,682 INFO PJM    da_lmp_D               ok  rows=120   4.0s
+2026-12-14 14:18:40,205 INFO PJM    da_lmp_D-1             ok  rows=120   3.5s
+2026-12-14 14:18:43,577 INFO PJM    da_lmp_D-2             ok  rows=120   3.4s
+2026-12-14 14:18:44,253 WARNING PJM verified RT not available (No data found for rt_hrl_lmps); using unverified
+2026-12-14 14:18:44,684 INFO PJM    rt_lmp_D-2             ok  rows=120   1.1s
+2026-12-14 14:18:45,229 WARNING PJM    as_da_D                attempt 1 failed: NoDataFoundException: No data found for da_reserve_market_results
+2026-12-14 14:19:05,646 WARNING PJM    as_da_D                attempt 2 failed: NoDataFoundException: No data found for da_reserve_market_results
+2026-12-14 14:20:06,150 WARNING PJM    as_da_D                attempt 3 failed: NoDataFoundException: No data found for da_reserve_market_results
+2026-12-14 14:20:06,150 ERROR PJM    as_da_D                FAILED
+2026-12-14 14:20:06,612 INFO PJM    as_da_D-1              ok  rows=120   0.5s
+2026-12-14 14:20:09,343 INFO PJM    load_forecast_D        ok  rows=24    2.7s
+2026-12-14 14:20:09,947 INFO PJM    load_forecast_D-2      ok  rows=24    0.6s
+2026-12-14 14:20:10,890 INFO PJM    load_actual_D-2        ok  rows=24    0.9s
+2026-12-14 14:20:11,305 INFO PJM    fuel_mix_D-2           ok  rows=240   0.4s
+2026-12-14 14:20:11,305 INFO PJM done in 99s
+2026-12-14 14:20:11,768 INFO MISO   da_lmp_D               ok  rows=120   0.5s
+2026-12-14 14:20:12,205 INFO MISO   da_lmp_D-1             ok  rows=120   0.4s
+2026-12-14 14:20:12,618 INFO MISO   da_lmp_D-2             ok  rows=120   0.4s
+2026-12-14 14:20:13,042 INFO MISO   rt_lmp_D-2             ok  rows=120   0.4s
+2026-12-14 14:20:13,383 INFO MISO   as_da_D                ok  rows=72    0.3s
+2026-12-14 14:20:13,756 INFO MISO   as_da_D-1              ok  rows=72    0.4s
+2026-12-14 14:20:13,830 INFO MISO   load_forecast_D        ok  rows=24    0.1s
+2026-12-14 14:20:14,143 INFO MISO   load_forecast_D-2      ok  rows=24    0.3s
+2026-12-14 14:20:14,238 INFO MISO   load_actual_D-2        ok  rows=24    0.1s
+2026-12-14 14:20:14,239 WARNING MISO   fuel_mix_D-2           attempt 1 failed: NotSupported: Only 'latest', 'today', and yesterday's date are supported
+2026-12-14 14:20:34,241 WARNING MISO   fuel_mix_D-2           attempt 2 failed: NotSupported: Only 'latest', 'today', and yesterday's date are supported
+2026-12-14 14:20:34,241 ERROR MISO   fuel_mix_D-2           FAILED
+2026-12-14 14:20:34,241 INFO MISO done in 23s
+2026-12-14 14:20:34,320 INFO this run: datasets ok 28/31 | file rows {'prices': 2780, 'as_prices': 3456, 'load': 504, 'fuel_mix': 1248, 'gas_prices': 1}
+2026-12-14 14:20:34,320 INFO   ERCOT still failing: fuel_mix_D-2
+2026-12-14 14:20:34,320 INFO   PJM still failing: as_da_D
+2026-12-14 14:20:34,320 INFO   MISO still failing: fuel_mix_D-2
