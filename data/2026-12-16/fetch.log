@@ -1,0 +1,130 @@
+2026-12-15 16:16:24,889 INFO report date D=2026-12-16 | DA days 2026-12-14,2026-12-15,2026-12-16 | RT day 2026-12-14 | ISOs CAISO,ERCOT,PJM,MISO,NYISO,ISONE,SPP
+2026-12-15 16:16:30,322 WARNING No data for 2026-12-16 00:00:00-08:00 to 2026-12-17 00:00:00-08:00
+2026-12-15 16:16:30,323 WARNING CAISO  da_lmp_D               attempt 1 failed: ValueError: No objects to concatenate
+2026-12-15 16:16:55,536 WARNING No data for 2026-12-16 00:00:00-08:00 to 2026-12-17 00:00:00-08:00
+2026-12-15 16:16:55,537 WARNING CAISO  da_lmp_D               attempt 2 failed: ValueError: No objects to concatenate
+2026-12-15 16:18:00,769 WARNING No data for 2026-12-16 00:00:00-08:00 to 2026-12-17 00:00:00-08:00
+2026-12-15 16:18:00,770 WARNING CAISO  da_lmp_D               attempt 3 failed: ValueError: No objects to concatenate
+2026-12-15 16:18:00,770 ERROR CAISO  da_lmp_D               FAILED
+2026-12-15 16:18:06,072 INFO CAISO  da_lmp_D-1             ok  rows=72    5.3s
+2026-12-15 16:18:11,379 INFO CAISO  da_lmp_D-2             ok  rows=72    5.3s
+2026-12-15 16:18:17,200 INFO CAISO  rt_lmp_D-2             ok  rows=72    5.8s
+2026-12-15 16:18:29,848 WARNING No data for 2026-12-16 00:00:00-08:00
+2026-12-15 16:18:29,856 INFO CAISO  as_da_D-1_D            ok  rows=96    12.7s
+2026-12-15 16:18:34,045 WARNING No data for 2026-12-16 00:00:00-08:00 to 2026-12-17 00:00:00-08:00
+2026-12-15 16:18:34,046 WARNING CAISO  load_forecast_D        attempt 1 failed: ValueError: No objects to concatenate
+2026-12-15 16:18:58,326 WARNING No data for 2026-12-16 00:00:00-08:00 to 2026-12-17 00:00:00-08:00
+2026-12-15 16:18:58,327 WARNING CAISO  load_forecast_D        attempt 2 failed: ValueError: No objects to concatenate
+2026-12-15 16:20:02,579 WARNING No data for 2026-12-16 00:00:00-08:00 to 2026-12-17 00:00:00-08:00
+2026-12-15 16:20:02,580 WARNING CAISO  load_forecast_D        attempt 3 failed: ValueError: No objects to concatenate
+2026-12-15 16:20:02,580 ERROR CAISO  load_forecast_D        FAILED
+2026-12-15 16:20:06,855 INFO CAISO  load_forecast_D-2      ok  rows=24    4.3s
+2026-12-15 16:20:07,079 INFO CAISO  load_actual_D-2        ok  rows=24    0.2s
+2026-12-15 16:20:07,189 INFO CAISO  fuel_mix_D-2           ok  rows=312   0.1s
+2026-12-15 16:20:11,562 INFO CAISO  gas_D-2                ok  rows=1     4.4s
+2026-12-15 16:20:11,562 INFO CAISO done in 227s
+2026-12-15 16:20:17,049 WARNING ERCOT  da_lmp_D               attempt 1 failed: NoDataFoundException: No documents found with the given parameters: {'report_type_id': 12331, 'date': Timestamp('2026-12-15 00:00:00-0600', tz='US/Central'), 'published_after': None, 'published_before': None, 'friendly_name_timestamp_after': None, 'friendly_name_timestamp_before': None, 'constructed_name_contains': 'csv.
+2026-12-15 16:20:38,620 WARNING ERCOT  da_lmp_D               attempt 2 failed: NoDataFoundException: No documents found with the given parameters: {'report_type_id': 12331, 'date': Timestamp('2026-12-15 00:00:00-0600', tz='US/Central'), 'published_after': None, 'published_before': None, 'friendly_name_timestamp_after': None, 'friendly_name_timestamp_before': None, 'constructed_name_contains': 'csv.
+2026-12-15 16:21:39,199 WARNING ERCOT  da_lmp_D               attempt 3 failed: NoDataFoundException: No documents found with the given parameters: {'report_type_id': 12331, 'date': Timestamp('2026-12-15 00:00:00-0600', tz='US/Central'), 'published_after': None, 'published_before': None, 'friendly_name_timestamp_after': None, 'friendly_name_timestamp_before': None, 'constructed_name_contains': 'csv.
+2026-12-15 16:21:39,199 ERROR ERCOT  da_lmp_D               FAILED
+2026-12-15 16:21:40,727 INFO ERCOT  da_lmp_D-1             ok  rows=120   1.5s
+2026-12-15 16:21:41,995 INFO ERCOT  da_lmp_D-2             ok  rows=120   1.3s
+2026-12-15 16:21:57,672 INFO ERCOT  rt_lmp_D-2             ok  rows=120   15.7s
+2026-12-15 16:21:57,904 WARNING ERCOT  as_da_D                attempt 1 failed: NoDataFoundException: No documents found with the given parameters: {'report_type_id': 12329, 'date': Timestamp('2026-12-15 00:00:00-0600', tz='US/Central'), 'published_after': None, 'published_before': None, 'friendly_name_timestamp_after': None, 'friendly_name_timestamp_before': None, 'constructed_name_contains': 'csv.
+2026-12-15 16:22:18,323 WARNING ERCOT  as_da_D                attempt 2 failed: NoDataFoundException: No documents found with the given parameters: {'report_type_id': 12329, 'date': Timestamp('2026-12-15 00:00:00-0600', tz='US/Central'), 'published_after': None, 'published_before': None, 'friendly_name_timestamp_after': None, 'friendly_name_timestamp_before': None, 'constructed_name_contains': 'csv.
+2026-12-15 16:23:18,569 WARNING ERCOT  as_da_D                attempt 3 failed: NoDataFoundException: No documents found with the given parameters: {'report_type_id': 12329, 'date': Timestamp('2026-12-15 00:00:00-0600', tz='US/Central'), 'published_after': None, 'published_before': None, 'friendly_name_timestamp_after': None, 'friendly_name_timestamp_before': None, 'constructed_name_contains': 'csv.
+2026-12-15 16:23:18,569 ERROR ERCOT  as_da_D                FAILED
+2026-12-15 16:23:19,017 INFO ERCOT  as_da_D-1              ok  rows=120   0.4s
+2026-12-15 16:23:52,867 INFO ERCOT  as_rt_D-2              ok  rows=24    33.9s
+2026-12-15 16:23:53,596 INFO ERCOT  load_forecast_D        ok  rows=24    0.7s
+2026-12-15 16:23:53,941 INFO ERCOT  load_actual_D-2        ok  rows=24    0.3s
+2026-12-15 16:23:54,109 INFO ERCOT  fuel_mix_D-2           ok  rows=192   0.2s
+2026-12-15 16:23:54,109 INFO ERCOT done in 223s
+2026-12-15 16:23:55,435 WARNING PJM    da_lmp_D               attempt 1 failed: NoDataFoundException: No data found for da_hrl_lmps
+2026-12-15 16:24:16,236 WARNING PJM    da_lmp_D               attempt 2 failed: NoDataFoundException: No data found for da_hrl_lmps
+2026-12-15 16:25:17,098 WARNING PJM    da_lmp_D               attempt 3 failed: NoDataFoundException: No data found for da_hrl_lmps
+2026-12-15 16:25:17,098 ERROR PJM    da_lmp_D               FAILED
+2026-12-15 16:25:21,344 INFO PJM    da_lmp_D-1             ok  rows=120   4.2s
+2026-12-15 16:25:26,084 INFO PJM    da_lmp_D-2             ok  rows=120   4.7s
+2026-12-15 16:25:30,662 INFO PJM    rt_lmp_D-2             ok  rows=120   4.6s
+2026-12-15 16:25:31,106 WARNING PJM    as_da_D                attempt 1 failed: NoDataFoundException: No data found for da_reserve_market_results
+2026-12-15 16:25:51,518 WARNING PJM    as_da_D                attempt 2 failed: NoDataFoundException: No data found for da_reserve_market_results
+2026-12-15 16:26:52,060 WARNING PJM    as_da_D                attempt 3 failed: NoDataFoundException: No data found for da_reserve_market_results
+2026-12-15 16:26:52,060 ERROR PJM    as_da_D                FAILED
+2026-12-15 16:26:52,541 INFO PJM    as_da_D-1              ok  rows=120   0.5s
+2026-12-15 16:26:54,216 INFO PJM    load_forecast_D        ok  rows=24    1.7s
+2026-12-15 16:26:54,828 INFO PJM    load_forecast_D-2      ok  rows=24    0.6s
+2026-12-15 16:26:56,086 INFO PJM    load_actual_D-2        ok  rows=24    1.3s
+2026-12-15 16:26:56,612 INFO PJM    fuel_mix_D-2           ok  rows=240   0.5s
+2026-12-15 16:26:56,612 INFO PJM done in 183s
+2026-12-15 16:26:56,969 WARNING MISO   da_lmp_D               attempt 1 failed: HTTPError: HTTP Error 404: The specified blob does not exist.
+2026-12-15 16:27:17,651 WARNING MISO   da_lmp_D               attempt 2 failed: HTTPError: HTTP Error 404: The specified blob does not exist.
+2026-12-15 16:28:17,989 WARNING MISO   da_lmp_D               attempt 3 failed: HTTPError: HTTP Error 404: The specified blob does not exist.
+2026-12-15 16:28:17,989 ERROR MISO   da_lmp_D               FAILED
+2026-12-15 16:28:18,392 INFO MISO   da_lmp_D-1             ok  rows=120   0.4s
+2026-12-15 16:28:18,801 INFO MISO   da_lmp_D-2             ok  rows=120   0.4s
+2026-12-15 16:28:19,194 INFO MISO   rt_lmp_D-2             ok  rows=120   0.4s
+2026-12-15 16:28:19,452 WARNING MISO   as_da_D                attempt 1 failed: HTTPError: 404 Client Error: The specified blob does not exist. for url: https://docs.misoenergy.org/marketreports/20261216_asm_exante_damcp.csv
+2026-12-15 16:28:39,883 WARNING MISO   as_da_D                attempt 2 failed: HTTPError: 404 Client Error: The specified blob does not exist. for url: https://docs.misoenergy.org/marketreports/20261216_asm_exante_damcp.csv
+2026-12-15 16:29:40,179 WARNING MISO   as_da_D                attempt 3 failed: HTTPError: 404 Client Error: The specified blob does not exist. for url: https://docs.misoenergy.org/marketreports/20261216_asm_exante_damcp.csv
+2026-12-15 16:29:40,179 ERROR MISO   as_da_D                FAILED
+2026-12-15 16:29:40,860 INFO MISO   as_da_D-1              ok  rows=72    0.7s
+2026-12-15 16:29:41,109 WARNING MISO df_al 2026-12-16 not available: HTTP Error 404: The specified blob does not exist.
+2026-12-15 16:29:41,373 INFO MISO   load_forecast_D        ok  rows=24    0.5s
+2026-12-15 16:29:41,775 INFO MISO   load_forecast_D-2      ok  rows=24    0.4s
+2026-12-15 16:29:42,098 WARNING MISO df_al 2026-12-16 not available: HTTP Error 404: The specified blob does not exist.
+2026-12-15 16:29:42,513 INFO MISO   load_actual_D-2        ok  rows=24    0.7s
+2026-12-15 16:29:42,910 INFO MISO   fuel_mix_D-2           ok  rows=192   0.4s
+2026-12-15 16:29:42,910 INFO MISO done in 166s
+2026-12-15 16:29:44,185 INFO NYISO  da_lmp_D               ok  rows=120   1.3s
+2026-12-15 16:29:45,435 INFO NYISO  da_lmp_D-1             ok  rows=120   1.2s
+2026-12-15 16:29:46,769 INFO NYISO  da_lmp_D-2             ok  rows=120   1.3s
+2026-12-15 16:29:47,670 INFO NYISO  rt_lmp_D-2             ok  rows=120   0.9s
+2026-12-15 16:29:47,945 INFO NYISO  as_da_D                ok  rows=1056  0.3s
+2026-12-15 16:29:48,240 INFO NYISO  as_da_D-1              ok  rows=1056  0.3s
+2026-12-15 16:29:48,541 INFO NYISO  load_forecast_D        ok  rows=24    0.3s
+2026-12-15 16:29:48,867 INFO NYISO  load_forecast_D-2      ok  rows=24    0.3s
+2026-12-15 16:29:49,367 INFO NYISO  load_actual_D-2        ok  rows=24    0.5s
+2026-12-15 16:29:49,838 INFO NYISO  fuel_mix_D-2           ok  rows=168   0.5s
+2026-12-15 16:29:49,838 INFO NYISO done in 7s
+2026-12-15 16:29:50,907 WARNING ISONE  da_lmp_D               attempt 1 failed: EmptyDataError: No columns to parse from file
+2026-12-15 16:30:11,925 WARNING ISONE  da_lmp_D               attempt 2 failed: EmptyDataError: No columns to parse from file
+2026-12-15 16:31:12,900 WARNING ISONE  da_lmp_D               attempt 3 failed: EmptyDataError: No columns to parse from file
+2026-12-15 16:31:12,900 ERROR ISONE  da_lmp_D               FAILED
+2026-12-15 16:31:14,636 INFO ISONE  da_lmp_D-1             ok  rows=96    1.7s
+2026-12-15 16:31:16,374 INFO ISONE  da_lmp_D-2             ok  rows=96    1.7s
+2026-12-15 16:31:18,859 INFO ISONE  rt_lmp_D-2             ok  rows=96    2.5s
+2026-12-15 16:31:21,346 INFO ISONE  as_rt_D-2              ok  rows=288   2.5s
+2026-12-15 16:31:21,514 INFO ISONE  load_forecast_D        ok  rows=24    0.2s
+2026-12-15 16:31:21,707 INFO ISONE  load_forecast_D-2      ok  rows=24    0.2s
+2026-12-15 16:31:22,469 INFO ISONE  load_actual_D-2        ok  rows=24    0.8s
+2026-12-15 16:31:23,311 INFO ISONE  fuel_mix_D-2           ok  rows=264   0.8s
+2026-12-15 16:31:23,311 INFO ISONE done in 93s
+2026-12-15 16:31:23,877 WARNING SPP    da_lmp_D               attempt 1 failed: HTTPError: HTTP Error 404: 
+2026-12-15 16:31:44,373 WARNING SPP    da_lmp_D               attempt 2 failed: HTTPError: HTTP Error 404: 
+2026-12-15 16:32:44,956 WARNING SPP    da_lmp_D               attempt 3 failed: HTTPError: HTTP Error 404: 
+2026-12-15 16:32:44,956 ERROR SPP    da_lmp_D               FAILED
+2026-12-15 16:32:50,123 INFO SPP    da_lmp_D-1             ok  rows=48    5.2s
+2026-12-15 16:32:55,223 INFO SPP    da_lmp_D-2             ok  rows=48    5.1s
+2026-12-15 16:32:55,714 WARNING SPP daily RT file not available (HTTP Error 404: ); using 5-minute interval files
+2026-12-15 16:37:37,426 INFO SPP    rt_lmp_D-2             ok  rows=48    282.2s
+2026-12-15 16:37:37,780 WARNING SPP    as_da_D                attempt 1 failed: HTTPError: HTTP Error 404: 
+2026-12-15 16:37:58,270 WARNING SPP    as_da_D                attempt 2 failed: HTTPError: HTTP Error 404: 
+2026-12-15 16:38:58,732 WARNING SPP    as_da_D                attempt 3 failed: HTTPError: HTTP Error 404: 
+2026-12-15 16:38:58,732 ERROR SPP    as_da_D                FAILED
+2026-12-15 16:38:59,161 INFO SPP    as_da_D-1              ok  rows=168   0.4s
+2026-12-15 16:38:59,161 WARNING SPP    load_forecast_D        attempt 1 failed: NoDataFoundException: No load forecast by BAA data found for 2026-12-16
+2026-12-15 16:39:19,162 WARNING SPP    load_forecast_D        attempt 2 failed: NoDataFoundException: No load forecast by BAA data found for 2026-12-16
+2026-12-15 16:40:19,163 WARNING SPP    load_forecast_D        attempt 3 failed: NoDataFoundException: No load forecast by BAA data found for 2026-12-16
+2026-12-15 16:40:19,163 ERROR SPP    load_forecast_D        FAILED
+2026-12-15 16:40:21,359 INFO SPP    load_forecast_D-2      ok  rows=24    2.2s
+2026-12-15 16:40:23,044 INFO SPP    load_actual_D-2        ok  rows=24    1.7s
+2026-12-15 16:40:56,957 INFO SPP    fuel_mix_D-2           ok  rows=264   33.9s
+2026-12-15 16:40:56,957 INFO SPP done in 574s
+2026-12-15 16:40:57,010 INFO this run: datasets ok 58/70 | file rows {'prices': 2208, 'as_prices': 3000, 'load': 456, 'fuel_mix': 1632, 'gas_prices': 1}
+2026-12-15 16:40:57,010 INFO   CAISO still failing: da_lmp_D, load_forecast_D
+2026-12-15 16:40:57,010 INFO   ERCOT still failing: da_lmp_D, as_da_D
+2026-12-15 16:40:57,010 INFO   PJM still failing: da_lmp_D, as_da_D
+2026-12-15 16:40:57,010 INFO   MISO still failing: da_lmp_D, as_da_D
+2026-12-15 16:40:57,010 INFO   ISONE still failing: da_lmp_D
+2026-12-15 16:40:57,010 INFO   SPP still failing: da_lmp_D, as_da_D, load_forecast_D
