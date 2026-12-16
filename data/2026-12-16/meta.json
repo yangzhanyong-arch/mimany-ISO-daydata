@@ -3,7 +3,7 @@
   "da_day": "2026-12-16",
   "da_prev_day": "2026-12-15",
   "rt_day": "2026-12-14",
-  "generated_at_utc": "2026-12-15T19:52:27Z",
+  "generated_at_utc": "2026-12-16T10:10:00Z",
   "gridstatus_version": "0.37.0",
   "timezones": {
     "CAISO": "US/Pacific",
@@ -60,37 +60,38 @@
     ]
   },
   "rows": {
-    "prices": 2712,
-    "as_prices": 3480,
-    "load": 480,
+    "prices": 2784,
+    "as_prices": 3576,
+    "load": 504,
     "fuel_mix": 1632,
     "gas_prices": 1
   },
   "status": {
     "CAISO": {
       "da_lmp_D": {
-        "ok": false,
-        "error": "ValueError: No objects to concatenate"
+        "ok": true,
+        "rows": 72,
+        "seconds": 5.7
       },
       "da_lmp_D-1": {
         "ok": true,
         "rows": 72,
-        "seconds": 5.5
+        "seconds": 5.6
       },
       "da_lmp_D-2": {
         "ok": true,
         "rows": 72,
-        "seconds": 5.4
+        "seconds": 5.6
       },
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 72,
-        "seconds": 5.9
+        "seconds": 6.1
       },
       "as_da_D-1_D": {
         "ok": true,
-        "rows": 96,
-        "seconds": 21.2
+        "rows": 192,
+        "seconds": 21.6
       },
       "load_forecast_D": {
         "ok": true,
@@ -100,49 +101,49 @@
       "load_forecast_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 8.6
+        "seconds": 8.7
       },
       "load_actual_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.5
+        "seconds": 0.4
       },
       "fuel_mix_D-2": {
         "ok": true,
         "rows": 312,
-        "seconds": 0.3
+        "seconds": 0.2
       },
       "gas_D-2": {
         "ok": true,
         "rows": 1,
-        "seconds": 4.5
+        "seconds": 4.6
       }
     },
     "ERCOT": {
       "da_lmp_D": {
         "ok": true,
         "rows": 120,
-        "seconds": 1.0
+        "seconds": 0.9
       },
       "da_lmp_D-1": {
         "ok": true,
         "rows": 120,
-        "seconds": 1.0
+        "seconds": 1.3
       },
       "da_lmp_D-2": {
         "ok": true,
         "rows": 120,
-        "seconds": 1.4
+        "seconds": 0.9
       },
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 120,
-        "seconds": 25.6
+        "seconds": 95.2
       },
       "as_da_D": {
         "ok": true,
         "rows": 120,
-        "seconds": 0.6
+        "seconds": 0.2
       },
       "as_da_D-1": {
         "ok": true,
@@ -152,12 +153,12 @@
       "as_rt_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 19.8
+        "seconds": 53.6
       },
       "load_forecast_D": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.7
+        "seconds": 0.8
       },
       "load_forecast_D-2": {
         "ok": true,
@@ -167,39 +168,40 @@
       "load_actual_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.1
+        "seconds": 0.3
       },
       "fuel_mix_D-2": {
         "ok": true,
         "rows": 192,
-        "seconds": 0.2
+        "seconds": 0.2,
+        "kept_from_earlier_run": true
       }
     },
     "PJM": {
       "da_lmp_D": {
         "ok": true,
         "rows": 120,
-        "seconds": 3.6
+        "seconds": 2.5
       },
       "da_lmp_D-1": {
         "ok": true,
         "rows": 120,
-        "seconds": 2.7
+        "seconds": 2.6
       },
       "da_lmp_D-2": {
         "ok": true,
         "rows": 120,
-        "seconds": 3.6
+        "seconds": 2.4
       },
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 120,
-        "seconds": 3.6
+        "seconds": 2.8
       },
       "as_da_D": {
         "ok": true,
         "rows": 120,
-        "seconds": 0.2
+        "seconds": 0.5
       },
       "as_da_D-1": {
         "ok": true,
@@ -209,29 +211,29 @@
       "load_forecast_D": {
         "ok": true,
         "rows": 24,
-        "seconds": 1.4
+        "seconds": 0.8
       },
       "load_forecast_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.3
+        "seconds": 0.8
       },
       "load_actual_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.5
+        "seconds": 0.4
       },
       "fuel_mix_D-2": {
         "ok": true,
         "rows": 240,
-        "seconds": 0.3
+        "seconds": 0.4
       }
     },
     "MISO": {
       "da_lmp_D": {
         "ok": true,
         "rows": 120,
-        "seconds": 0.9
+        "seconds": 0.3
       },
       "da_lmp_D-1": {
         "ok": true,
@@ -246,12 +248,12 @@
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 120,
-        "seconds": 0.2
+        "seconds": 0.3
       },
       "as_da_D": {
         "ok": true,
         "rows": 72,
-        "seconds": 0.5
+        "seconds": 0.4
       },
       "as_da_D-1": {
         "ok": true,
@@ -261,7 +263,7 @@
       "load_forecast_D": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.2
+        "seconds": 0.4
       },
       "load_forecast_D-2": {
         "ok": true,
@@ -271,162 +273,164 @@
       "load_actual_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       "fuel_mix_D-2": {
         "ok": true,
         "rows": 192,
-        "seconds": 0.2
+        "seconds": 0.2,
+        "kept_from_earlier_run": true
       }
     },
     "NYISO": {
       "da_lmp_D": {
         "ok": true,
         "rows": 120,
-        "seconds": 1.3
+        "seconds": 0.4
       },
       "da_lmp_D-1": {
         "ok": true,
         "rows": 120,
-        "seconds": 1.2
+        "seconds": 0.4
       },
       "da_lmp_D-2": {
         "ok": true,
         "rows": 120,
-        "seconds": 1.3
+        "seconds": 0.5
       },
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 120,
-        "seconds": 0.9
+        "seconds": 0.4
       },
       "as_da_D": {
         "ok": true,
         "rows": 1056,
-        "seconds": 0.3
+        "seconds": 0.1
       },
       "as_da_D-1": {
         "ok": true,
         "rows": 1056,
-        "seconds": 0.3
+        "seconds": 0.1
       },
       "load_forecast_D": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.3
+        "seconds": 0.0
       },
       "load_forecast_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.3
+        "seconds": 0.1
       },
       "load_actual_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.5
+        "seconds": 0.1
       },
       "fuel_mix_D-2": {
         "ok": true,
         "rows": 168,
-        "seconds": 0.5
+        "seconds": 0.1
       }
     },
     "ISONE": {
       "da_lmp_D": {
         "ok": true,
         "rows": 96,
-        "seconds": 1.6
+        "seconds": 1.0
       },
       "da_lmp_D-1": {
         "ok": true,
         "rows": 96,
-        "seconds": 1.2
+        "seconds": 0.9
       },
       "da_lmp_D-2": {
         "ok": true,
         "rows": 96,
-        "seconds": 1.6
+        "seconds": 0.9
       },
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 96,
-        "seconds": 2.2
+        "seconds": 1.8
       },
       "as_rt_D-2": {
         "ok": true,
         "rows": 288,
-        "seconds": 0.9
+        "seconds": 0.8
       },
       "load_forecast_D": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.2
+        "seconds": 0.0
       },
       "load_forecast_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       "load_actual_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.8
+        "seconds": 0.6
       },
       "fuel_mix_D-2": {
         "ok": true,
         "rows": 264,
-        "seconds": 1.4
+        "seconds": 0.7
       }
     },
     "SPP": {
       "da_lmp_D": {
         "ok": true,
         "rows": 48,
-        "seconds": 8.6
+        "seconds": 5.3
       },
       "da_lmp_D-1": {
         "ok": true,
         "rows": 48,
-        "seconds": 7.3
+        "seconds": 6.0
       },
       "da_lmp_D-2": {
         "ok": true,
         "rows": 48,
-        "seconds": 8.8
+        "seconds": 3.1
       },
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 48,
-        "seconds": 596.9
+        "seconds": 362.3
       },
       "as_da_D": {
         "ok": true,
         "rows": 168,
-        "seconds": 1.2
+        "seconds": 0.3
       },
       "as_da_D-1": {
         "ok": true,
         "rows": 168,
-        "seconds": 2.2
+        "seconds": 0.3
       },
       "load_forecast_D": {
-        "ok": false,
-        "error": "NoDataFoundException: No load forecast by BAA data found for 2026-12-16"
+        "ok": true,
+        "rows": 24,
+        "seconds": 0.3
       },
       "load_forecast_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 1.1
+        "seconds": 0.3
       },
       "load_actual_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 1.1
+        "seconds": 0.3
       },
       "fuel_mix_D-2": {
         "ok": true,
         "rows": 264,
-        "seconds": 32.2
+        "seconds": 22.3
       }
     }
   },
@@ -458,6 +462,18 @@
         "ERCOT",
         "PJM",
         "MISO",
+        "ISONE",
+        "SPP"
+      ]
+    },
+    {
+      "at_utc": "2026-12-16T10:10:00Z",
+      "isos": [
+        "CAISO",
+        "ERCOT",
+        "PJM",
+        "MISO",
+        "NYISO",
         "ISONE",
         "SPP"
       ]
