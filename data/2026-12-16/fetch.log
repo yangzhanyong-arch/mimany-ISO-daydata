@@ -293,3 +293,4 @@
 2026-12-16 10:10:00,210 INFO SPP    fuel_mix_D-2           ok  rows=264   22.3s
 2026-12-16 10:10:00,210 INFO SPP done in 400s
 2026-12-16 10:10:00,289 INFO this run: datasets ok 68/70 | file rows {'prices': 2784, 'as_prices': 3576, 'load': 504, 'fuel_mix': 1632, 'gas_prices': 1}
+2026-12-16 11:46:23,446 INFO retry-failed: nothing to retry for 2026-12-16
