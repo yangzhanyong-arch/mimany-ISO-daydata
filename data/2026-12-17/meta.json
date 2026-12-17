@@ -3,7 +3,7 @@
   "da_day": "2026-12-17",
   "da_prev_day": "2026-12-16",
   "rt_day": "2026-12-15",
-  "generated_at_utc": "2026-12-17T02:59:38Z",
+  "generated_at_utc": "2026-12-17T06:03:55Z",
   "gridstatus_version": "0.37.0",
   "timezones": {
     "CAISO": "US/Pacific",
@@ -378,41 +378,41 @@
       "da_lmp_D": {
         "ok": true,
         "rows": 48,
-        "seconds": 3.7
+        "seconds": 3.2
       },
       "da_lmp_D-1": {
         "ok": true,
         "rows": 48,
-        "seconds": 3.3
+        "seconds": 3.5
       },
       "da_lmp_D-2": {
         "ok": true,
         "rows": 48,
-        "seconds": 3.3
+        "seconds": 3.1
       },
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 40,
-        "seconds": 187.7
+        "seconds": 224.4
       },
       "as_da_D": {
         "ok": true,
         "rows": 168,
-        "seconds": 0.3
+        "seconds": 0.6
       },
       "as_da_D-1": {
         "ok": true,
         "rows": 168,
-        "seconds": 0.3
+        "seconds": 0.4
       },
       "load_forecast_D": {
         "ok": false,
-        "error": "NoDataFoundException: No load forecast by BAA data found for 2026-12-17"
+        "error": "HTTPError: HTTP Error 404: "
       },
       "load_forecast_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.3
+        "seconds": 0.5
       },
       "load_actual_D-2": {
         "ok": true,
@@ -422,7 +422,7 @@
       "fuel_mix_D-2": {
         "ok": true,
         "rows": 264,
-        "seconds": 21.6
+        "seconds": 19.9
       }
     }
   },
@@ -444,6 +444,12 @@
         "MISO",
         "NYISO",
         "ISONE",
+        "SPP"
+      ]
+    },
+    {
+      "at_utc": "2026-12-17T06:03:55Z",
+      "isos": [
         "SPP"
       ]
     }
