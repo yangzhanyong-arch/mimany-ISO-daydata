@@ -3,7 +3,7 @@
   "da_day": "2026-12-19",
   "da_prev_day": "2026-12-18",
   "rt_day": "2026-12-17",
-  "generated_at_utc": "2026-12-19T01:51:15Z",
+  "generated_at_utc": "2026-12-19T05:26:49Z",
   "gridstatus_version": "0.37.0",
   "timezones": {
     "CAISO": "US/Pacific",
@@ -383,32 +383,32 @@
       "da_lmp_D": {
         "ok": true,
         "rows": 48,
-        "seconds": 3.3
+        "seconds": 5.3
       },
       "da_lmp_D-1": {
         "ok": true,
         "rows": 48,
-        "seconds": 3.3
+        "seconds": 4.5
       },
       "da_lmp_D-2": {
         "ok": true,
         "rows": 48,
-        "seconds": 3.6
+        "seconds": 4.5
       },
       "rt_lmp_D-2": {
         "ok": true,
         "rows": 48,
-        "seconds": 210.8
+        "seconds": 262.8
       },
       "as_da_D": {
         "ok": true,
         "rows": 168,
-        "seconds": 0.4
+        "seconds": 0.5
       },
       "as_da_D-1": {
         "ok": true,
         "rows": 168,
-        "seconds": 0.2
+        "seconds": 0.5
       },
       "load_forecast_D": {
         "ok": false,
@@ -417,7 +417,7 @@
       "load_forecast_D-2": {
         "ok": true,
         "rows": 24,
-        "seconds": 0.3
+        "seconds": 0.4
       },
       "load_actual_D-2": {
         "ok": true,
@@ -427,7 +427,7 @@
       "fuel_mix_D-2": {
         "ok": true,
         "rows": 264,
-        "seconds": 20.1
+        "seconds": 27.4
       }
     }
   },
@@ -449,6 +449,12 @@
         "MISO",
         "NYISO",
         "ISONE",
+        "SPP"
+      ]
+    },
+    {
+      "at_utc": "2026-12-19T05:26:49Z",
+      "isos": [
         "SPP"
       ]
     }
