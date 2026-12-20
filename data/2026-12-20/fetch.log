@@ -84,3 +84,21 @@
 2026-12-20 01:37:44,011 INFO SPP done in 296s
 2026-12-20 01:37:44,069 INFO this run: datasets ok 69/70 | file rows {'prices': 2784, 'as_prices': 3576, 'load': 480, 'fuel_mix': 1608, 'gas_prices': 1}
 2026-12-20 01:37:44,070 INFO   SPP still failing: load_forecast_D
+2026-12-20 05:09:55,618 INFO report date D=2026-12-20 | DA days 2026-12-18,2026-12-19,2026-12-20 | RT day 2026-12-18 | ISOs SPP
+2026-12-20 05:09:59,081 INFO SPP    da_lmp_D               ok  rows=48    3.5s
+2026-12-20 05:10:02,252 INFO SPP    da_lmp_D-1             ok  rows=48    3.2s
+2026-12-20 05:10:07,456 INFO SPP    da_lmp_D-2             ok  rows=48    5.2s
+2026-12-20 05:10:08,048 WARNING SPP daily RT file not available (HTTP Error 404: ); using 5-minute interval files
+2026-12-20 05:13:37,841 INFO SPP    rt_lmp_D-2             ok  rows=48    210.4s
+2026-12-20 05:13:38,126 INFO SPP    as_da_D                ok  rows=168   0.3s
+2026-12-20 05:13:38,451 INFO SPP    as_da_D-1              ok  rows=168   0.3s
+2026-12-20 05:13:38,451 WARNING SPP    load_forecast_D        attempt 1 failed: NoDataFoundException: No load forecast by BAA data found for 2026-12-20
+2026-12-20 05:13:58,452 WARNING SPP    load_forecast_D        attempt 2 failed: NoDataFoundException: No load forecast by BAA data found for 2026-12-20
+2026-12-20 05:14:58,453 WARNING SPP    load_forecast_D        attempt 3 failed: NoDataFoundException: No load forecast by BAA data found for 2026-12-20
+2026-12-20 05:14:58,453 ERROR SPP    load_forecast_D        FAILED
+2026-12-20 05:14:58,750 INFO SPP    load_forecast_D-2      ok  rows=24    0.3s
+2026-12-20 05:14:59,037 INFO SPP    load_actual_D-2        ok  rows=24    0.3s
+2026-12-20 05:15:20,199 INFO SPP    fuel_mix_D-2           ok  rows=264   21.2s
+2026-12-20 05:15:20,199 INFO SPP done in 325s
+2026-12-20 05:15:20,248 INFO this run: datasets ok 9/10 | file rows {'prices': 2784, 'as_prices': 3576, 'load': 480, 'fuel_mix': 1608, 'gas_prices': 1}
+2026-12-20 05:15:20,248 INFO   SPP still failing: load_forecast_D
