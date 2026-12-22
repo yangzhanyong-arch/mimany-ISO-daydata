@@ -1,0 +1,85 @@
+2026-12-22 03:33:28,529 INFO report date D=2026-12-22 | DA days 2026-12-20,2026-12-21,2026-12-22 | RT day 2026-12-20 | ISOs CAISO,ERCOT,PJM,MISO,NYISO,ISONE,SPP
+2026-12-22 03:33:34,426 INFO CAISO  da_lmp_D               ok  rows=72    5.9s
+2026-12-22 03:33:39,919 INFO CAISO  da_lmp_D-1             ok  rows=72    5.5s
+2026-12-22 03:33:45,423 INFO CAISO  da_lmp_D-2             ok  rows=72    5.5s
+2026-12-22 03:33:51,736 INFO CAISO  rt_lmp_D-2             ok  rows=72    6.3s
+2026-12-22 03:34:00,836 INFO CAISO  as_da_D-1_D            ok  rows=192   9.1s
+2026-12-22 03:34:05,486 INFO CAISO  load_forecast_D        ok  rows=24    4.6s
+2026-12-22 03:34:10,120 INFO CAISO  load_forecast_D-2      ok  rows=24    4.6s
+2026-12-22 03:34:10,638 INFO CAISO  load_actual_D-2        ok  rows=24    0.5s
+2026-12-22 03:34:10,810 INFO CAISO  fuel_mix_D-2           ok  rows=312   0.2s
+2026-12-22 03:34:15,566 INFO CAISO  gas_D-2                ok  rows=1     4.8s
+2026-12-22 03:34:15,566 INFO CAISO done in 47s
+2026-12-22 03:34:16,693 INFO ERCOT  da_lmp_D               ok  rows=120   1.1s
+2026-12-22 03:34:17,410 INFO ERCOT  da_lmp_D-1             ok  rows=120   0.7s
+2026-12-22 03:34:17,815 INFO ERCOT  da_lmp_D-2             ok  rows=120   0.4s
+2026-12-22 03:34:48,669 INFO ERCOT  rt_lmp_D-2             ok  rows=120   30.9s
+2026-12-22 03:34:48,926 INFO ERCOT  as_da_D                ok  rows=120   0.3s
+2026-12-22 03:34:49,379 INFO ERCOT  as_da_D-1              ok  rows=120   0.5s
+2026-12-22 03:36:09,358 INFO ERCOT  as_rt_D-2              ok  rows=24    80.0s
+2026-12-22 03:36:09,804 INFO ERCOT  load_forecast_D        ok  rows=24    0.4s
+2026-12-22 03:36:09,849 INFO ERCOT  load_actual_D-2        ok  rows=24    0.0s
+2026-12-22 03:36:10,181 INFO ERCOT  fuel_mix_D-2           ok  rows=192   0.3s
+2026-12-22 03:36:10,181 INFO ERCOT done in 115s
+2026-12-22 03:36:13,917 INFO PJM    da_lmp_D               ok  rows=120   3.6s
+2026-12-22 03:36:19,615 INFO PJM    da_lmp_D-1             ok  rows=120   5.7s
+2026-12-22 03:36:22,789 INFO PJM    da_lmp_D-2             ok  rows=120   3.2s
+2026-12-22 03:36:25,672 INFO PJM    rt_lmp_D-2             ok  rows=120   2.9s
+2026-12-22 03:36:26,062 INFO PJM    as_da_D                ok  rows=120   0.4s
+2026-12-22 03:36:26,440 INFO PJM    as_da_D-1              ok  rows=120   0.4s
+2026-12-22 03:36:27,549 INFO PJM    load_forecast_D        ok  rows=24    1.1s
+2026-12-22 03:36:27,985 INFO PJM    load_forecast_D-2      ok  rows=24    0.4s
+2026-12-22 03:36:28,562 INFO PJM    load_actual_D-2        ok  rows=24    0.6s
+2026-12-22 03:36:29,391 INFO PJM    fuel_mix_D-2           ok  rows=240   0.8s
+2026-12-22 03:36:29,391 INFO PJM done in 19s
+2026-12-22 03:36:29,933 INFO MISO   da_lmp_D               ok  rows=120   0.5s
+2026-12-22 03:36:30,341 INFO MISO   da_lmp_D-1             ok  rows=120   0.4s
+2026-12-22 03:36:30,875 INFO MISO   da_lmp_D-2             ok  rows=120   0.5s
+2026-12-22 03:36:31,268 INFO MISO   rt_lmp_D-2             ok  rows=120   0.4s
+2026-12-22 03:36:34,118 INFO MISO   as_da_D                ok  rows=72    2.9s
+2026-12-22 03:36:34,696 INFO MISO   as_da_D-1              ok  rows=72    0.6s
+2026-12-22 03:36:34,844 WARNING MISO df_al 2026-12-22 not available: HTTP Error 404: The specified blob does not exist.
+2026-12-22 03:36:34,901 INFO MISO   load_forecast_D        ok  rows=24    0.2s
+2026-12-22 03:36:34,941 INFO MISO   load_forecast_D-2      ok  rows=24    0.0s
+2026-12-22 03:36:35,063 WARNING MISO df_al 2026-12-22 not available: HTTP Error 404: The specified blob does not exist.
+2026-12-22 03:36:35,099 INFO MISO   load_actual_D-2        ok  rows=24    0.2s
+2026-12-22 03:36:35,447 INFO MISO   fuel_mix_D-2           ok  rows=192   0.3s
+2026-12-22 03:36:35,447 INFO MISO done in 6s
+2026-12-22 03:36:36,319 INFO NYISO  da_lmp_D               ok  rows=120   0.9s
+2026-12-22 03:36:37,288 INFO NYISO  da_lmp_D-1             ok  rows=120   1.0s
+2026-12-22 03:36:38,096 INFO NYISO  da_lmp_D-2             ok  rows=120   0.8s
+2026-12-22 03:36:38,917 INFO NYISO  rt_lmp_D-2             ok  rows=120   0.8s
+2026-12-22 03:36:38,997 INFO NYISO  as_da_D                ok  rows=1056  0.1s
+2026-12-22 03:36:39,105 INFO NYISO  as_da_D-1              ok  rows=1056  0.1s
+2026-12-22 03:36:39,273 INFO NYISO  load_forecast_D        ok  rows=24    0.2s
+2026-12-22 03:36:39,351 INFO NYISO  load_forecast_D-2      ok  rows=24    0.1s
+2026-12-22 03:36:39,591 INFO NYISO  load_actual_D-2        ok  rows=24    0.2s
+2026-12-22 03:36:39,852 INFO NYISO  fuel_mix_D-2           ok  rows=168   0.3s
+2026-12-22 03:36:39,852 INFO NYISO done in 4s
+2026-12-22 03:36:41,089 INFO ISONE  da_lmp_D               ok  rows=96    1.2s
+2026-12-22 03:36:42,309 INFO ISONE  da_lmp_D-1             ok  rows=96    1.2s
+2026-12-22 03:36:43,569 INFO ISONE  da_lmp_D-2             ok  rows=96    1.3s
+2026-12-22 03:36:45,858 INFO ISONE  rt_lmp_D-2             ok  rows=96    2.3s
+2026-12-22 03:36:46,747 INFO ISONE  as_rt_D-2              ok  rows=288   0.9s
+2026-12-22 03:36:46,855 INFO ISONE  load_forecast_D        ok  rows=24    0.1s
+2026-12-22 03:36:47,144 INFO ISONE  load_forecast_D-2      ok  rows=24    0.3s
+2026-12-22 03:36:47,838 INFO ISONE  load_actual_D-2        ok  rows=24    0.7s
+2026-12-22 03:36:48,532 INFO ISONE  fuel_mix_D-2           ok  rows=240   0.7s
+2026-12-22 03:36:48,532 INFO ISONE done in 9s
+2026-12-22 03:36:51,797 INFO SPP    da_lmp_D               ok  rows=48    3.3s
+2026-12-22 03:36:54,798 INFO SPP    da_lmp_D-1             ok  rows=48    3.0s
+2026-12-22 03:36:57,965 INFO SPP    da_lmp_D-2             ok  rows=48    3.2s
+2026-12-22 03:36:58,441 WARNING SPP daily RT file not available (HTTP Error 404: ); using 5-minute interval files
+2026-12-22 03:40:27,530 INFO SPP    rt_lmp_D-2             ok  rows=48    209.6s
+2026-12-22 03:40:27,796 INFO SPP    as_da_D                ok  rows=168   0.3s
+2026-12-22 03:40:28,089 INFO SPP    as_da_D-1              ok  rows=168   0.3s
+2026-12-22 03:40:28,090 WARNING SPP    load_forecast_D        attempt 1 failed: NoDataFoundException: No load forecast by BAA data found for 2026-12-22
+2026-12-22 03:40:48,091 WARNING SPP    load_forecast_D        attempt 2 failed: NoDataFoundException: No load forecast by BAA data found for 2026-12-22
+2026-12-22 03:41:48,092 WARNING SPP    load_forecast_D        attempt 3 failed: NoDataFoundException: No load forecast by BAA data found for 2026-12-22
+2026-12-22 03:41:48,092 ERROR SPP    load_forecast_D        FAILED
+2026-12-22 03:41:48,398 INFO SPP    load_forecast_D-2      ok  rows=24    0.3s
+2026-12-22 03:41:48,685 INFO SPP    load_actual_D-2        ok  rows=24    0.3s
+2026-12-22 03:42:09,212 INFO SPP    fuel_mix_D-2           ok  rows=264   20.5s
+2026-12-22 03:42:09,212 INFO SPP done in 321s
+2026-12-22 03:42:09,298 INFO this run: datasets ok 69/70 | file rows {'prices': 2784, 'as_prices': 3576, 'load': 480, 'fuel_mix': 1608, 'gas_prices': 1}
+2026-12-22 03:42:09,298 INFO   SPP still failing: load_forecast_D
