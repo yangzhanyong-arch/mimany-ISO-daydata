@@ -83,3 +83,17 @@
 2026-12-31 03:15:11,864 INFO SPP done in 295s
 2026-12-31 03:15:11,925 INFO this run: datasets ok 69/70 | file rows {'prices': 2784, 'as_prices': 3576, 'load': 480, 'fuel_mix': 1632, 'gas_prices': 1}
 2026-12-31 03:15:11,925 INFO   SPP still failing: load_forecast_D
+2026-12-31 06:32:58,994 INFO report date D=2026-12-31 | DA days 2026-12-29,2026-12-30,2026-12-31 | RT day 2026-12-29 | ISOs SPP
+2026-12-31 06:33:02,450 INFO SPP    da_lmp_D               ok  rows=48    3.5s
+2026-12-31 06:33:05,682 INFO SPP    da_lmp_D-1             ok  rows=48    3.2s
+2026-12-31 06:33:08,808 INFO SPP    da_lmp_D-2             ok  rows=48    3.1s
+2026-12-31 06:33:09,046 WARNING SPP daily RT file not available (HTTP Error 404: ); using 5-minute interval files
+2026-12-31 06:36:41,228 INFO SPP    rt_lmp_D-2             ok  rows=48    212.4s
+2026-12-31 06:36:41,528 INFO SPP    as_da_D                ok  rows=168   0.3s
+2026-12-31 06:36:41,805 INFO SPP    as_da_D-1              ok  rows=168   0.3s
+2026-12-31 06:36:42,110 INFO SPP    load_forecast_D        ok  rows=24    0.3s
+2026-12-31 06:36:42,424 INFO SPP    load_forecast_D-2      ok  rows=24    0.3s
+2026-12-31 06:36:42,725 INFO SPP    load_actual_D-2        ok  rows=24    0.3s
+2026-12-31 06:37:02,670 INFO SPP    fuel_mix_D-2           ok  rows=264   19.9s
+2026-12-31 06:37:02,670 INFO SPP done in 244s
+2026-12-31 06:37:02,735 INFO this run: datasets ok 10/10 | file rows {'prices': 2784, 'as_prices': 3576, 'load': 504, 'fuel_mix': 1632, 'gas_prices': 1}
